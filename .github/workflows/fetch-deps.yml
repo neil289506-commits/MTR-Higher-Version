@@ -7,6 +7,9 @@ on:
         description: Minecraft 版本
         default: "26.2"
 
+permissions:
+  contents: write
+
 jobs:
   fetch:
     runs-on: ubuntu-latest
@@ -61,3 +64,10 @@ jobs:
           name: mc-deps
           path: mc-deps.zip
           retention-days: 3
+
+      - name: 發佈成 Release（公開 repo 才能讓我下載）
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete deps-${{ inputs.mc }} --yes --cleanup-tag || true
+          gh release create deps-${{ inputs.mc }} mc-deps.zip --title "deps ${{ inputs.mc }}" --notes "編譯用依賴"
