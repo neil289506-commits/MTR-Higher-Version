@@ -1,0 +1,58 @@
+name: 抓取舊版對照與反編譯原始碼
+
+on:
+  workflow_dispatch:
+    inputs:
+      mc:
+        description: 新版 Minecraft
+        default: "26.2"
+      old:
+        description: 舊版 Minecraft（用來對照改名）
+        default: "1.20.4"
+
+permissions:
+  contents: write
+
+jobs:
+  extra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "25"
+
+      - name: 下載舊版 Mojang 對照表
+        env:
+          OLD: ${{ inputs.old }}
+        run: |
+          set -euo pipefail
+          mkdir -p out
+          curl -fsSL https://piston-meta.mojang.com/mc/game/version_manifest_v2.json -o manifest.json
+          URL=$(jq -r --arg v "$OLD" '.versions[] | select(.id==$v) | .url' manifest.json)
+          curl -fsSL "$URL" -o old.json
+          jq -r '.downloads.client_mappings.url' old.json | xargs curl -fsSL -o out/mojmap-$OLD.txt
+          ls -la out
+
+      - name: 反編譯新版 Minecraft 原始碼
+        env:
+          MC: ${{ inputs.mc }}
+        run: |
+          set -euo pipefail
+          curl -fsSL https://piston-meta.mojang.com/mc/game/version_manifest_v2.json -o manifest.json
+          URL=$(jq -r --arg v "$MC" '.versions[] | select(.id==$v) | .url' manifest.json)
+          curl -fsSL "$URL" -o new.json
+          jq -r '.downloads.client.url' new.json | xargs curl -fsSL -o client.jar
+          curl -fsSL -L https://github.com/Vineflower/vineflower/releases/download/1.11.1/vineflower-1.11.1.jar -o vf.jar
+          mkdir -p src
+          java -jar vf.jar -dgs=1 -log=WARN client.jar src
+          cd src && zip -qr ../out/mc-$MC-sources.zip . && cd ..
+          ls -la out
+
+      - name: 打包並發佈 Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          cd out && zip -qr ../extra.zip . && cd ..
+          gh release delete extra-${{ inputs.mc }} --repo "${{ github.repository }}" --yes --cleanup-tag || true
+          gh release create extra-${{ inputs.mc }} extra.zip --repo "${{ github.repository }}" --title "extra ${{ inputs.mc }}" --notes "舊版對照表與 26.2 反編譯原始碼"
