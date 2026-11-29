@@ -69,5 +69,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release delete deps-${{ inputs.mc }} --yes --cleanup-tag || true
-          gh release create deps-${{ inputs.mc }} mc-deps.zip --title "deps ${{ inputs.mc }}" --notes "編譯用依賴"
+          gh release delete deps-${{ inputs.mc }} --repo "${{ github.repository }}" --yes --cleanup-tag || true
+          gh release create deps-${{ inputs.mc }} mc-deps.zip --repo "${{ github.repository }}" --title "deps ${{ inputs.mc }}" --notes "編譯用依賴"
