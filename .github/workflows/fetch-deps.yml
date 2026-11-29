@@ -1,0 +1,63 @@
+name: 抓取 26.2 編譯依賴
+
+on:
+  workflow_dispatch:
+    inputs:
+      mc:
+        description: Minecraft 版本
+        default: "26.2"
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 下載 Minecraft 本體與函式庫
+        env:
+          MC: ${{ inputs.mc }}
+        run: |
+          set -euo pipefail
+          mkdir -p out/minecraft/libraries
+          curl -fsSL https://piston-meta.mojang.com/mc/game/version_manifest_v2.json -o manifest.json
+          URL=$(jq -r --arg v "$MC" '.versions[] | select(.id==$v) | .url' manifest.json)
+          [ -n "$URL" ] || { echo "找不到版本 $MC"; jq -r '.versions[0:10][].id' manifest.json; exit 1; }
+          curl -fsSL "$URL" -o out/minecraft/$MC.json
+          jq -r '.downloads.client.url' out/minecraft/$MC.json | xargs curl -fsSL -o out/minecraft/$MC.jar
+          jq -r '.libraries[] | select(.downloads.artifact) | .downloads.artifact | "\(.url) \(.path)"' out/minecraft/$MC.json | while read -r u p; do
+            mkdir -p "out/minecraft/libraries/$(dirname "$p")"
+            curl -fsSL "$u" -o "out/minecraft/libraries/$p"
+          done
+
+      - name: 下載 Fabric Loader 與 Fabric API
+        env:
+          MC: ${{ inputs.mc }}
+        run: |
+          set -euo pipefail
+          mkdir -p out/fabric
+          LOADER=$(curl -fsSL "https://meta.fabricmc.net/v2/versions/loader/$MC" | jq -r '[.[] | select(.loader.stable)][0].loader.version')
+          echo "Loader: $LOADER"
+          curl -fsSL "https://maven.fabricmc.net/net/fabricmc/fabric-loader/$LOADER/fabric-loader-$LOADER.jar" -o out/fabric/fabric-loader-$LOADER.jar
+          curl -fsSL "https://maven.fabricmc.net/net/fabricmc/fabric-loader/$LOADER/fabric-loader-$LOADER-sources.jar" -o out/fabric/fabric-loader-$LOADER-sources.jar || true
+          curl -fsSL https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/maven-metadata.xml -o meta.xml
+          API=$(grep -o "<version>[^<]*+$MC[^<]*</version>" meta.xml | sed 's/<[^>]*>//g' | tail -1)
+          echo "Fabric API: $API"
+          [ -n "$API" ] || { echo "找不到對應 $MC 的 Fabric API"; exit 1; }
+          curl -fsSL "https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/$API/fabric-api-$API.jar" -o out/fabric/fabric-api-$API.jar
+          curl -fsSL "https://maven.fabricmc.net/net/fabricmc/fabric-api/fabric-api/$API/fabric-api-$API-sources.jar" -o out/fabric/fabric-api-$API-sources.jar || true
+
+      - name: 下載 JDK 25
+        run: |
+          set -euo pipefail
+          mkdir -p out/jdk
+          curl -fsSL -L "https://api.adoptium.net/v3/binary/latest/25/ga/linux/x64/jdk/hotspot/normal/eclipse" -o out/jdk/jdk25-linux-x64.tar.gz
+
+      - name: 打包
+        run: |
+          find out -type f | wc -l
+          du -sh out
+          cd out && zip -qr ../mc-deps.zip .
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mc-deps
+          path: mc-deps.zip
+          retention-days: 3
