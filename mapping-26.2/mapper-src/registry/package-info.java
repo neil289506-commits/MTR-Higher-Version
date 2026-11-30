@@ -1,0 +1,7 @@
+@ParametersAreNonnullByDefault
+@ParametersAreNonnullByDefault
+package org.mtr.mapping.registry;
+
+import javax.annotation.ParametersAreNonnullByDefault;
+
+import javax.annotation.ParametersAreNonnullByDefault;

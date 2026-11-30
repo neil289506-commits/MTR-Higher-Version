@@ -1,0 +1,2612 @@
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=37201 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:7: error: package org.spongepowered.asm.mixin does not exist
+import org.spongepowered.asm.mixin.Mixin;
+                                  ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:8: error: package org.spongepowered.asm.mixin.injection does not exist
+import org.spongepowered.asm.mixin.injection.At;
+                                            ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:9: error: package org.spongepowered.asm.mixin.injection does not exist
+import org.spongepowered.asm.mixin.injection.Inject;
+                                            ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:10: error: package org.spongepowered.asm.mixin.injection.callback does not exist
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+                                                     ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:12: error: cannot find symbol
+@Mixin(AvatarRenderer.class)
+ ^
+  symbol: class Mixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:16: error: cannot find symbol
+	public void getRenderOffset(AbstractClientPlayer abstractClientPlayerEntity, float f, CallbackInfoReturnable<Vec3> callbackInfoReturnable) {
+	                                                                                      ^
+  symbol:   class CallbackInfoReturnable
+  location: class PlayerRendererOffsetMixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:4: error: package org.spongepowered.asm.mixin does not exist
+import org.spongepowered.asm.mixin.Mixin;
+                                  ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:5: error: package org.spongepowered.asm.mixin.gen does not exist
+import org.spongepowered.asm.mixin.gen.Accessor;
+                                      ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:7: error: cannot find symbol
+@Mixin(ServerPlayer.class)
+ ^
+  symbol: class Mixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:9: error: package org.spongepowered.asm.mixin does not exist
+import org.spongepowered.asm.mixin.Mixin;
+                                  ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:10: error: package org.spongepowered.asm.mixin.injection does not exist
+import org.spongepowered.asm.mixin.injection.At;
+                                            ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:11: error: package org.spongepowered.asm.mixin.injection does not exist
+import org.spongepowered.asm.mixin.injection.Inject;
+                                            ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:12: error: package org.spongepowered.asm.mixin.injection.callback does not exist
+import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
+                                                     ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:16: error: cannot find symbol
+@Mixin(ClientLevel.class)
+ ^
+  symbol: class Mixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:20: error: cannot find symbol
+	private void getEntities(CallbackInfoReturnable<Iterable<Entity>> callbackInfoReturnable) {
+	                         ^
+  symbol:   class CallbackInfoReturnable
+  location: class ClientWorldRenderingMixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:3: error: cannot find symbol
+import com.mojang.blaze3d.platform.GlStateManager;
+                                  ^
+  symbol:   class GlStateManager
+  location: package com.mojang.blaze3d.platform
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:13: error: cannot find symbol
+	ModelPart modelPart;
+	^
+  symbol:   class ModelPart
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:17: error: cannot find symbol
+	private ModelPartData modelPartData;
+	        ^
+  symbol:   class ModelPartData
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:22: error: cannot find symbol
+	ModelPartExtension(ModelPartData modelPartData) {
+	                   ^
+  symbol:   class ModelPartData
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:27: error: cannot find symbol
+	private ModelPartExtension(String name, ModelPartData modelPartData) {
+	                                        ^
+  symbol:   class ModelPartData
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:5: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:7: error: cannot find symbol
+import com.mojang.blaze3d.vertex.Tesselator;
+                                ^
+  symbol:   class Tesselator
+  location: package com.mojang.blaze3d.vertex
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:9: error: cannot find symbol
+import net.minecraft.client.renderer.MultiBufferSource;
+                                    ^
+  symbol:   class MultiBufferSource
+  location: package net.minecraft.client.renderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:94: error: cannot find symbol
+	void setModelPart(ModelPart mainModelPart) {
+	                  ^
+  symbol:   class ModelPart
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:110: error: cannot find symbol
+	private ModelTransform getModelTransform() {
+	        ^
+  symbol:   class ModelTransform
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:30: error: cannot find symbol
+	final MultiBufferSource vertexConsumerProvider;
+	      ^
+  symbol:   class MultiBufferSource
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:31: error: cannot find symbol
+	final GuiGraphics drawContext;
+	      ^
+  symbol:   class GuiGraphics
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:39: error: cannot find symbol
+	public static void createInstanceSafe(@Nullable PoseStack matrixStack, @Nullable MultiBufferSource vertexConsumerProvider, Consumer<GraphicsHolder> consumer) {
+	                                                                                 ^
+  symbol:   class MultiBufferSource
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:44: error: cannot find symbol
+	public static void createInstanceSafe(GuiGraphics drawContext, Consumer<GraphicsHolder> consumer) {
+	                                      ^
+  symbol:   class GuiGraphics
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:60: error: cannot find symbol
+	private GraphicsHolder(@Nullable PoseStack matrixStack, @Nullable MultiBufferSource vertexConsumerProvider) {
+	                                                                  ^
+  symbol:   class MultiBufferSource
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:67: error: cannot find symbol
+	private GraphicsHolder(GuiGraphics drawContext) {
+	                       ^
+  symbol:   class GuiGraphics
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:4: error: cannot find symbol
+import net.minecraft.client.renderer.ShaderInstance;
+                                    ^
+  symbol:   class ShaderInstance
+  location: package net.minecraft.client.renderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:50: error: cannot find symbol
+	private static List<RawMesh> loadModel(Obj sourceObj, Map<String, Mtl> materials, Function<String, Identifier> textureResolver, AtlasManager atlasManager) {
+	                                       ^
+  symbol:   class Obj
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:50: error: cannot find symbol
+	private static List<RawMesh> loadModel(Obj sourceObj, Map<String, Mtl> materials, Function<String, Identifier> textureResolver, AtlasManager atlasManager) {
+	                                                                  ^
+  symbol:   class Mtl
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:3: error: package de.javagl.obj does not exist
+import de.javagl.obj.*;
+                ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:189: error: cannot find symbol
+	private static class ZeroFloatTuple implements FloatTuple {
+	                                               ^
+  symbol:   class FloatTuple
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:4: error: cannot find symbol
+import net.minecraft.client.renderer.ShaderInstance;
+                                    ^
+  symbol:   class ShaderInstance
+  location: package net.minecraft.client.renderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:33: error: cannot find symbol
+	private static ShaderInstance currentShaderProgram;
+	               ^
+  symbol:   class ShaderInstance
+  location: class GlStateTracker
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:5: error: cannot find symbol
+import net.minecraft.client.renderer.ShaderInstance;
+                                    ^
+  symbol:   class ShaderInstance
+  location: package net.minecraft.client.renderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:22: error: cannot find symbol
+	private final Map<String, ShaderInstance> shaders = new HashMap<>();
+	                          ^
+  symbol:   class ShaderInstance
+  location: class ShaderManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistryClient.java:6: error: cannot find symbol
+import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
+                                                  ^
+  symbol:   class HudRenderCallback
+  location: package net.fabricmc.fabric.api.client.rendering.v1
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:7: error: package net.fabricmc.fabric.api.itemgroup.v1 does not exist
+import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
+                                           ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:8: error: package net.fabricmc.fabric.api.itemgroup.v1 does not exist
+import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+                                           ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:9: error: cannot find symbol
+import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+                                            ^
+  symbol:   class PacketByteBufs
+  location: package net.fabricmc.fabric.api.networking.v1
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:12: error: cannot find symbol
+import net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityTypeBuilder;
+                                                       ^
+  symbol:   class FabricEntityTypeBuilder
+  location: package net.fabricmc.fabric.api.object.builder.v1.entity
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockItemExtension.java:4: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockItemExtension.java:17: error: cannot find symbol
+	public final InteractionResultHolder<ItemStack> use(net.minecraft.world.level.Level world, net.minecraft.world.entity.player.Player user, net.minecraft.world.InteractionHand hand) {
+	             ^
+  symbol:   class InteractionResultHolder
+  location: class BlockItemExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:3: error: package net.fabricmc.fabric.api.blockrenderlayer.v1 does not exist
+import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
+                                                  ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:4: error: package net.fabricmc.fabric.api.client.keybinding.v1 does not exist
+import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
+                                                   ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:6: error: cannot find symbol
+import net.fabricmc.fabric.api.client.particle.v1.ParticleFactoryRegistry;
+                                                 ^
+  symbol:   class ParticleFactoryRegistry
+  location: package net.fabricmc.fabric.api.client.particle.v1
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:7: error: cannot find symbol
+import net.fabricmc.fabric.api.client.rendering.v1.ColorProviderRegistry;
+                                                  ^
+  symbol:   class ColorProviderRegistry
+  location: package net.fabricmc.fabric.api.client.rendering.v1
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:9: error: cannot find symbol
+import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+                                            ^
+  symbol:   class PacketByteBufs
+  location: package net.fabricmc.fabric.api.networking.v1
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:10: error: cannot find symbol
+import net.minecraft.client.renderer.item.ItemProperties;
+                                         ^
+  symbol:   class ItemProperties
+  location: package net.minecraft.client.renderer.item
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:3: error: cannot find symbol
+import net.minecraft.client.renderer.MultiBufferSource;
+                                    ^
+  symbol:   class MultiBufferSource
+  location: package net.minecraft.client.renderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:10: error: wrong number of type arguments; required 2
+public abstract class BlockEntityRenderer<T extends BlockEntityExtension> implements net.minecraft.client.renderer.blockentity.BlockEntityRenderer<T> {
+                                                                                                                                                  ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityRenderer.java:3: error: cannot find symbol
+import net.minecraft.client.renderer.MultiBufferSource;
+                                    ^
+  symbol:   class MultiBufferSource
+  location: package net.minecraft.client.renderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityRenderer.java:10: error: wrong number of type arguments; required 2
+public abstract class EntityRenderer<T extends EntityExtension> extends net.minecraft.client.renderer.entity.EntityRenderer<T> {
+                                                                                                                           ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ParticleFactoryExtension.java:8: error: cannot find symbol
+import org.mtr.mapping.holder.SpriteBillboardParticle;
+                             ^
+  symbol:   class SpriteBillboardParticle
+  location: package org.mtr.mapping.holder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:69: error: cannot find symbol
+	public void registerBlockColors(BlockColorProvider blockColorProvider, BlockRegistryObject... blocks) {
+	                                ^
+  symbol:   class BlockColorProvider
+  location: class RegistryClient
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:78: error: cannot find symbol
+	public void registerItemColors(ItemColorProvider itemColorProvider, ItemRegistryObject... items) {
+	                               ^
+  symbol:   class ItemColorProvider
+  location: class RegistryClient
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ParticleFactoryExtension.java:56: error: cannot find symbol
+		SpriteBillboardParticle create(ClientWorld clientWorld, double x, double y, double z, double velocityX, double velocityY, double velocityZ);
+		^
+  symbol:   class SpriteBillboardParticle
+  location: interface CreateSpriteBillboardParticle
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityRenderer.java:19: error: cannot find symbol
+	public final void render(T entity, float yaw, float tickDelta, PoseStack matrices, MultiBufferSource vertexConsumers, int light) {
+	                                                                                   ^
+  symbol:   class MultiBufferSource
+  location: class EntityRenderer<T>
+  where T is a type-variable:
+    T extends EntityExtension declared in class EntityRenderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:18: error: cannot find symbol
+	public final void render(T entity, float tickDelta, PoseStack matrices, MultiBufferSource vertexConsumers, int light, int overlay) {
+	                                                                        ^
+  symbol:   class MultiBufferSource
+  location: class BlockEntityRenderer<T>
+  where T is a type-variable:
+    T extends BlockEntityExtension declared in class BlockEntityRenderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:3: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:9: error: cannot find symbol
+public class CheckboxWidgetExtension extends CheckboxWidgetAbstractMapping {
+                                             ^
+  symbol: class CheckboxWidgetAbstractMapping
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:40: error: cannot find symbol
+	public final void renderWidget(GuiGraphics context, int mouseX, int mouseY, float delta) {
+	                               ^
+  symbol:   class GuiGraphics
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DirectionHelper.java:5: error: cannot find symbol
+import org.mtr.mapping.holder.DirectionProperty;
+                             ^
+  symbol:   class DirectionProperty
+  location: package org.mtr.mapping.holder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DirectionHelper.java:9: error: cannot find symbol
+	DirectionProperty FACING = new DirectionProperty(HorizontalDirectionalBlock.FACING);
+	^
+  symbol:   class DirectionProperty
+  location: interface DirectionHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DirectionHelper.java:10: error: cannot find symbol
+	DirectionProperty FACING_NORMAL = new DirectionProperty(DirectionalBlock.FACING);
+	^
+  symbol:   class DirectionProperty
+  location: interface DirectionHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ClickableWidgetExtension.java:3: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ClickableWidgetExtension.java:33: error: cannot find symbol
+	public final void renderWidget(GuiGraphics context, int mouseX, int mouseY, float delta) {
+	                               ^
+  symbol:   class GuiGraphics
+  location: class ClickableWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SliderWidgetExtension.java:3: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SliderWidgetExtension.java:35: error: cannot find symbol
+	public final void renderWidget(GuiGraphics drawContext, int mouseX, int mouseY, float delta) {
+	                               ^
+  symbol:   class GuiGraphics
+  location: class SliderWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:3: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:36: error: cannot find symbol
+	public final void render(GuiGraphics context, int mouseX, int mouseY, float delta) {
+	                         ^
+  symbol:   class GuiGraphics
+  location: class ScreenExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:49: error: cannot find symbol
+	public final void renderBackground(GuiGraphics context, int mouseX, int mouseY, float delta) {
+	                                   ^
+  symbol:   class GuiGraphics
+  location: class ScreenExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextFieldWidgetExtension.java:4: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextFieldWidgetExtension.java:54: error: cannot find symbol
+	public final void renderWidget(GuiGraphics context, int mouseX, int mouseY, float delta) {
+	                               ^
+  symbol:   class GuiGraphics
+  location: class TextFieldWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:64: error: cannot find symbol
+	private final GameRules.Key<GameRules.BooleanRule> gameRuleBoolean;
+	                       ^
+  symbol:   class Key
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:64: error: cannot find symbol
+	private final GameRules.Key<GameRules.BooleanRule> gameRuleBoolean;
+	                                     ^
+  symbol:   class BooleanRule
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:66: error: cannot find symbol
+	private final GameRules.Key<GameRules.IntRule> gameRuleInteger;
+	                       ^
+  symbol:   class Key
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:66: error: cannot find symbol
+	private final GameRules.Key<GameRules.IntRule> gameRuleInteger;
+	                                     ^
+  symbol:   class IntRule
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
+	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
+	                            ^
+  symbol:   class Key
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
+	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
+	                                          ^
+  symbol:   class BooleanRule
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
+	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
+	                                                                                            ^
+  symbol:   class Key
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
+	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
+	                                                                                                          ^
+  symbol:   class IntRule
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:4: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:14: error: cannot find symbol
+	private VertexConsumer vertexConsumer;
+	        ^
+  symbol:   class VertexConsumer
+  location: class GuiDrawing
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:15: error: cannot find symbol
+	private GuiGraphics drawContext;
+	        ^
+  symbol:   class GuiGraphics
+  location: class GuiDrawing
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:16: error: cannot find symbol
+	private BufferBuilder bufferBuilder;
+	        ^
+  symbol:   class BufferBuilder
+  location: class GuiDrawing
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:5: error: package net.minecraft.client.render does not exist
+import net.minecraft.client.render.*;
+                           ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ButtonWidgetExtension.java:3: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ButtonWidgetExtension.java:37: error: cannot find symbol
+	public final void renderWidget(GuiGraphics context, int mouseX, int mouseY, float delta) {
+	                               ^
+  symbol:   class GuiGraphics
+  location: class ButtonWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TexturedButtonWidgetExtension.java:3: error: cannot find symbol
+import net.minecraft.client.gui.GuiGraphics;
+                               ^
+  symbol:   class GuiGraphics
+  location: package net.minecraft.client.gui
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TexturedButtonWidgetExtension.java:37: error: cannot find symbol
+	public final void renderWidget(GuiGraphics context, int mouseX, int mouseY, float delta) {
+	                               ^
+  symbol:   class GuiGraphics
+  location: class TexturedButtonWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ItemExtension.java:4: error: cannot find symbol
+import net.minecraft.world.InteractionResultHolder;
+                          ^
+  symbol:   class InteractionResultHolder
+  location: package net.minecraft.world
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ItemExtension.java:19: error: cannot find symbol
+	public final InteractionResultHolder<net.minecraft.world.item.ItemStack> use(net.minecraft.world.level.Level world, net.minecraft.world.entity.player.Player user, net.minecraft.world.InteractionHand hand) {
+	             ^
+  symbol:   class InteractionResultHolder
+  location: class ItemExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:15: error: cannot find symbol
+	@Inject(method = "getPositionOffset(Lnet/minecraft/client/network/AbstractClientPlayer;F)Lnet/minecraft/util/math/Vec3;", at = @At(value = "RETURN"), cancellable = true)
+	 ^
+  symbol:   class Inject
+  location: class PlayerRendererOffsetMixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:15: error: cannot find symbol
+	@Inject(method = "getPositionOffset(Lnet/minecraft/client/network/AbstractClientPlayer;F)Lnet/minecraft/util/math/Vec3;", at = @At(value = "RETURN"), cancellable = true)
+	                                                                                                                                ^
+  symbol:   class At
+  location: class PlayerRendererOffsetMixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:10: error: cannot find symbol
+	@Accessor("inTeleportationState")
+	 ^
+  symbol:   class Accessor
+  location: interface PlayerTeleportationStateAccessor
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:19: error: cannot find symbol
+	@Inject(method = "getEntities", at = @At(value = "RETURN"), cancellable = true)
+	 ^
+  symbol:   class Inject
+  location: class ClientWorldRenderingMixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:19: error: cannot find symbol
+	@Inject(method = "getEntities", at = @At(value = "RETURN"), cancellable = true)
+	                                      ^
+  symbol:   class At
+  location: class ClientWorldRenderingMixin
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/object/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
+@ParametersAreNonnullByDefault
+^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:17: error: cannot find symbol
+		if (EntityHelper.HIDDEN_PLAYERS.stream().anyMatch(uuid -> uuid.equals(abstractClientPlayerEntity.getUuid()))) {
+		                                                                                                ^
+  symbol:   method getUuid()
+  location: variable abstractClientPlayerEntity of type AbstractClientPlayer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:134: error: cannot find symbol
+				final double ax = vertices.get(i1).position.getX() - vertices.get(i0).position.getX();
+				                                           ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:134: error: cannot find symbol
+				final double ax = vertices.get(i1).position.getX() - vertices.get(i0).position.getX();
+				                                                                              ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:135: error: cannot find symbol
+				final double ay = vertices.get(i1).position.getY() - vertices.get(i0).position.getY();
+				                                           ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:135: error: cannot find symbol
+				final double ay = vertices.get(i1).position.getY() - vertices.get(i0).position.getY();
+				                                                                              ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:136: error: cannot find symbol
+				final double az = vertices.get(i1).position.getZ() - vertices.get(i0).position.getZ();
+				                                           ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:136: error: cannot find symbol
+				final double az = vertices.get(i1).position.getZ() - vertices.get(i0).position.getZ();
+				                                                                              ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:137: error: cannot find symbol
+				final double bx = vertices.get(i2).position.getX() - vertices.get(i0).position.getX();
+				                                           ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:137: error: cannot find symbol
+				final double bx = vertices.get(i2).position.getX() - vertices.get(i0).position.getX();
+				                                                                              ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:138: error: cannot find symbol
+				final double by = vertices.get(i2).position.getY() - vertices.get(i0).position.getY();
+				                                           ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:138: error: cannot find symbol
+				final double by = vertices.get(i2).position.getY() - vertices.get(i0).position.getY();
+				                                                                              ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:139: error: cannot find symbol
+				final double bz = vertices.get(i2).position.getZ() - vertices.get(i0).position.getZ();
+				                                           ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:139: error: cannot find symbol
+				final double bz = vertices.get(i2).position.getZ() - vertices.get(i0).position.getZ();
+				                                                                              ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:180: error: cannot find symbol
+				byteBuffer.putFloat(position.getX()).putFloat(position.getY()).putFloat(position.getZ());
+				                            ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:180: error: cannot find symbol
+				byteBuffer.putFloat(position.getX()).putFloat(position.getY()).putFloat(position.getZ());
+				                                                      ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:180: error: cannot find symbol
+				byteBuffer.putFloat(position.getX()).putFloat(position.getY()).putFloat(position.getZ());
+				                                                                                ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:194: error: cannot find symbol
+				byteBuffer.put((byte) (normal.getX() * 0x7F)).put((byte) (normal.getY() * 0x7F)).put((byte) (normal.getZ() * 0x7F));
+				                                                                                                   ^
+  symbol:   method getZ()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:194: error: cannot find symbol
+				byteBuffer.put((byte) (normal.getX() * 0x7F)).put((byte) (normal.getY() * 0x7F)).put((byte) (normal.getZ() * 0x7F));
+				                                                                ^
+  symbol:   method getY()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:194: error: cannot find symbol
+				byteBuffer.put((byte) (normal.getX() * 0x7F)).put((byte) (normal.getY() * 0x7F)).put((byte) (normal.getZ() * 0x7F));
+				                             ^
+  symbol:   method getX()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:230: error: cannot find symbol
+		return vector3f.getX() == 0 && vector3f.getY() == 0 && vector3f.getZ() == 0;
+		               ^
+  symbol:   method getX()
+  location: variable vector3f of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:230: error: cannot find symbol
+		return vector3f.getX() == 0 && vector3f.getY() == 0 && vector3f.getZ() == 0;
+		                                       ^
+  symbol:   method getY()
+  location: variable vector3f of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:230: error: cannot find symbol
+		return vector3f.getX() == 0 && vector3f.getY() == 0 && vector3f.getZ() == 0;
+		                                                               ^
+  symbol:   method getZ()
+  location: variable vector3f of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:246: error: cannot find symbol
+			vertex.position.data.rotateAxis((float) Math.toRadians(angle), axis.getX(), axis.getY(), axis.getZ());
+			                                                                   ^
+  symbol:   method getX()
+  location: variable axis of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:246: error: cannot find symbol
+			vertex.position.data.rotateAxis((float) Math.toRadians(angle), axis.getX(), axis.getY(), axis.getZ());
+			                                                                                ^
+  symbol:   method getY()
+  location: variable axis of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:246: error: cannot find symbol
+			vertex.position.data.rotateAxis((float) Math.toRadians(angle), axis.getX(), axis.getY(), axis.getZ());
+			                                                                                             ^
+  symbol:   method getZ()
+  location: variable axis of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:247: error: cannot find symbol
+			vertex.normal.data.rotateAxis((float) Math.toRadians(angle), axis.getX(), axis.getY(), axis.getZ());
+			                                                                 ^
+  symbol:   method getX()
+  location: variable axis of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:247: error: cannot find symbol
+			vertex.normal.data.rotateAxis((float) Math.toRadians(angle), axis.getX(), axis.getY(), axis.getZ());
+			                                                                              ^
+  symbol:   method getY()
+  location: variable axis of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:247: error: cannot find symbol
+			vertex.normal.data.rotateAxis((float) Math.toRadians(angle), axis.getX(), axis.getY(), axis.getZ());
+			                                                                                           ^
+  symbol:   method getZ()
+  location: variable axis of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:261: error: cannot find symbol
+			final float nx2 = vertex.normal.getX() * vertex.normal.getX();
+			                               ^
+  symbol:   method getX()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:261: error: cannot find symbol
+			final float nx2 = vertex.normal.getX() * vertex.normal.getX();
+			                                                      ^
+  symbol:   method getX()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:262: error: cannot find symbol
+			final float ny2 = vertex.normal.getY() * vertex.normal.getY();
+			                               ^
+  symbol:   method getY()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:262: error: cannot find symbol
+			final float ny2 = vertex.normal.getY() * vertex.normal.getY();
+			                                                      ^
+  symbol:   method getY()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:263: error: cannot find symbol
+			final float nz2 = vertex.normal.getZ() * vertex.normal.getZ();
+			                               ^
+  symbol:   method getZ()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:263: error: cannot find symbol
+			final float nz2 = vertex.normal.getZ() * vertex.normal.getZ();
+			                                                      ^
+  symbol:   method getZ()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:311: error: cannot find symbol
+			final float n1 = ratio * (dir.getX() * vertex.position.getX() + dir.getY() * vertex.position.getY() + dir.getZ() * vertex.position.getZ());
+			                             ^
+  symbol:   method getX()
+  location: variable dir of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:311: error: cannot find symbol
+			final float n1 = ratio * (dir.getX() * vertex.position.getX() + dir.getY() * vertex.position.getY() + dir.getZ() * vertex.position.getZ());
+			                                                      ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:311: error: cannot find symbol
+			final float n1 = ratio * (dir.getX() * vertex.position.getX() + dir.getY() * vertex.position.getY() + dir.getZ() * vertex.position.getZ());
+			                                                                   ^
+  symbol:   method getY()
+  location: variable dir of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:311: error: cannot find symbol
+			final float n1 = ratio * (dir.getX() * vertex.position.getX() + dir.getY() * vertex.position.getY() + dir.getZ() * vertex.position.getZ());
+			                                                                                            ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:311: error: cannot find symbol
+			final float n1 = ratio * (dir.getX() * vertex.position.getX() + dir.getY() * vertex.position.getY() + dir.getZ() * vertex.position.getZ());
+			                                                                                                         ^
+  symbol:   method getZ()
+  location: variable dir of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:311: error: cannot find symbol
+			final float n1 = ratio * (dir.getX() * vertex.position.getX() + dir.getY() * vertex.position.getY() + dir.getZ() * vertex.position.getZ());
+			                                                                                                                                  ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:316: error: cannot find symbol
+				final float n2 = ratio * (shear.getX() * vertex.normal.getX() + shear.getY() * vertex.normal.getY() + shear.getZ() * vertex.normal.getZ());
+				                               ^
+  symbol:   method getX()
+  location: variable shear of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:316: error: cannot find symbol
+				final float n2 = ratio * (shear.getX() * vertex.normal.getX() + shear.getY() * vertex.normal.getY() + shear.getZ() * vertex.normal.getZ());
+				                                                      ^
+  symbol:   method getX()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:316: error: cannot find symbol
+				final float n2 = ratio * (shear.getX() * vertex.normal.getX() + shear.getY() * vertex.normal.getY() + shear.getZ() * vertex.normal.getZ());
+				                                                                     ^
+  symbol:   method getY()
+  location: variable shear of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:316: error: cannot find symbol
+				final float n2 = ratio * (shear.getX() * vertex.normal.getX() + shear.getY() * vertex.normal.getY() + shear.getZ() * vertex.normal.getZ());
+				                                                                                            ^
+  symbol:   method getY()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:316: error: cannot find symbol
+				final float n2 = ratio * (shear.getX() * vertex.normal.getX() + shear.getY() * vertex.normal.getY() + shear.getZ() * vertex.normal.getZ());
+				                                                                                                           ^
+  symbol:   method getZ()
+  location: variable shear of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:316: error: cannot find symbol
+				final float n2 = ratio * (shear.getX() * vertex.normal.getX() + shear.getY() * vertex.normal.getY() + shear.getZ() * vertex.normal.getZ());
+				                                                                                                                                  ^
+  symbol:   method getZ()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:53: error: cannot find symbol
+			RenderLayer.getEntityTranslucentCull(texture)
+			           ^
+  symbol:   method getEntityTranslucentCull(Identifier)
+  location: class RenderLayer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:61: error: cannot find symbol
+			RenderLayer.getBeaconBeam(texture, translucent)
+			           ^
+  symbol:   method getBeaconBeam(Identifier,Boolean)
+  location: class RenderLayer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:69: error: cannot find symbol
+			RenderLayer.getEntityCutout(texture)
+			           ^
+  symbol:   method getEntityCutout(Identifier)
+  location: class RenderLayer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:116: error: cannot find symbol
+		RenderSystem.setShaderTexture(0, texture.data);
+		            ^
+  symbol:   method setShaderTexture(int,Identifier)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:120: error: cannot find symbol
+			RenderSystem.enableBlend(); // TransparentState
+			            ^
+  symbol:   method enableBlend()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:121: error: package GlStateManager does not exist
+			RenderSystem.blendFuncSeparate(GlStateManager.SrcFactor.SRC_ALPHA, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SrcFactor.ONE, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA);
+			                                             ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:121: error: package GlStateManager does not exist
+			RenderSystem.blendFuncSeparate(GlStateManager.SrcFactor.SRC_ALPHA, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SrcFactor.ONE, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA);
+			                                                                                 ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:121: error: package GlStateManager does not exist
+			RenderSystem.blendFuncSeparate(GlStateManager.SrcFactor.SRC_ALPHA, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SrcFactor.ONE, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA);
+			                                                                                                                               ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:121: error: package GlStateManager does not exist
+			RenderSystem.blendFuncSeparate(GlStateManager.SrcFactor.SRC_ALPHA, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA, GlStateManager.SrcFactor.ONE, GlStateManager.DstFactor.ONE_MINUS_SRC_ALPHA);
+			                                                                                                                                                             ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:123: error: cannot find symbol
+			RenderSystem.disableBlend();
+			            ^
+  symbol:   method disableBlend()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:126: error: cannot find symbol
+		RenderSystem.enableDepthTest(); // DepthTestState
+		            ^
+  symbol:   method enableDepthTest()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:127: error: cannot find symbol
+		RenderSystem.depthFunc(GL33.GL_LEQUAL);
+		            ^
+  symbol:   method depthFunc(int)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:128: error: cannot find symbol
+		RenderSystem.enableCull();
+		            ^
+  symbol:   method enableCull()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:129: error: cannot find symbol
+		MinecraftClient.getInstance().getGameRendererMapped().getLightmapTextureManager().enable(); // LightmapState
+		                                                     ^
+  symbol:   method getLightmapTextureManager()
+  location: class GameRenderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:130: error: cannot find symbol
+		MinecraftClient.getInstance().getGameRendererMapped().getOverlayTexture().setupOverlayColor(); // OverlayState
+		                                                                         ^
+  symbol:   method setupOverlayColor()
+  location: class OverlayTexture
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:131: error: cannot find symbol
+		RenderSystem.depthMask(writeDepthBuf); // WriteMaskState
+		            ^
+  symbol:   method depthMask(boolean)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/OptimizedModel.java:102: error: cannot find symbol
+						matrixStack.multiply(Axis.POSITIVE_Y.rotationDegrees(180));
+						                         ^
+  symbol:   variable POSITIVE_Y
+  location: interface Axis
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/OptimizedModel.java:147: error: cannot find symbol
+						final float x = vertex.position.getX();
+						                               ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/OptimizedModel.java:148: error: cannot find symbol
+						final float y = vertex.position.getY();
+						                               ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/OptimizedModel.java:149: error: cannot find symbol
+						final float z = vertex.position.getZ();
+						                               ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/object/VertexBuffer.java:50: error: cannot find symbol
+			RenderSystem.recordRenderCall(this::close);
+			            ^
+  symbol:   method recordRenderCall(this::close)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/object/VertexArray.java:58: error: cannot find symbol
+			RenderSystem.recordRenderCall(this::close);
+			            ^
+  symbol:   method recordRenderCall(this::close)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:9: error: CapturingVertexConsumer is not abstract and does not override abstract method setLineWidth(float) in VertexConsumer
+public final class CapturingVertexConsumer implements VertexConsumer {
+             ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:20: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:26: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:32: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:39: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:45: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:51: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:57: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:63: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/CapturingVertexConsumer.java:67: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:57: error: cannot find symbol
+		final ModelPartExtension modelPartExtension = new ModelPartExtension(name, modelPartData.addChild(name, ModelPartBuilder.create(), getModelTransform()));
+		                                                                                                        ^
+  symbol:   variable ModelPartBuilder
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:66: error: cannot find symbol
+		final ModelPartBuilder modelPartBuilder = ModelPartBuilder.create().mirrored(mirrored).cuboid(name, x, y, z, sizeX, sizeY, sizeZ, new Dilation(inflation), tempU, tempV);
+		      ^
+  symbol:   class ModelPartBuilder
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:66: error: cannot find symbol
+		final ModelPartBuilder modelPartBuilder = ModelPartBuilder.create().mirrored(mirrored).cuboid(name, x, y, z, sizeX, sizeY, sizeZ, new Dilation(inflation), tempU, tempV);
+		                                                                                                                                      ^
+  symbol:   class Dilation
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:66: error: cannot find symbol
+		final ModelPartBuilder modelPartBuilder = ModelPartBuilder.create().mirrored(mirrored).cuboid(name, x, y, z, sizeX, sizeY, sizeZ, new Dilation(inflation), tempU, tempV);
+		                                          ^
+  symbol:   variable ModelPartBuilder
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:101: error: cannot find symbol
+			modelPartData = modelPartData.addChild(getLastName(), ModelPartBuilder.create(), ModelTransform.of(0, 0, 0, 0, 0, 0));
+			                                                      ^
+  symbol:   variable ModelPartBuilder
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:101: error: cannot find symbol
+			modelPartData = modelPartData.addChild(getLastName(), ModelPartBuilder.create(), ModelTransform.of(0, 0, 0, 0, 0, 0));
+			                                                                                 ^
+  symbol:   variable ModelTransform
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelPartExtension.java:111: error: cannot find symbol
+		return ModelTransform.of(tempPivotX, tempPivotY, tempPivotZ, tempRotationX, tempRotationY, tempRotationZ);
+		       ^
+  symbol:   variable ModelTransform
+  location: class ModelPartExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:77: error: cannot find symbol
+			matrixStack.push();
+			           ^
+  symbol:   method push()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:85: error: cannot find symbol
+			matrixStack.pop();
+			           ^
+  symbol:   method pop()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:107: error: cannot find symbol
+			matrixStack.multiply(Axis.POSITIVE_X.rotation(angle));
+			                         ^
+  symbol:   variable POSITIVE_X
+  location: interface Axis
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:114: error: cannot find symbol
+			matrixStack.multiply(Axis.POSITIVE_Y.rotation(angle));
+			                         ^
+  symbol:   variable POSITIVE_Y
+  location: interface Axis
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:121: error: cannot find symbol
+			matrixStack.multiply(Axis.POSITIVE_Z.rotation(angle));
+			                         ^
+  symbol:   variable POSITIVE_Z
+  location: interface Axis
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:128: error: cannot find symbol
+			matrixStack.multiply(Axis.POSITIVE_X.rotationDegrees(angle));
+			                         ^
+  symbol:   variable POSITIVE_X
+  location: interface Axis
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:135: error: cannot find symbol
+			matrixStack.multiply(Axis.POSITIVE_Y.rotationDegrees(angle));
+			                         ^
+  symbol:   variable POSITIVE_Y
+  location: interface Axis
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:142: error: cannot find symbol
+			matrixStack.multiply(Axis.POSITIVE_Z.rotationDegrees(angle));
+			                         ^
+  symbol:   variable POSITIVE_Z
+  location: interface Axis
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:148: error: cannot find symbol
+		return matrixStack == null ? new org.mtr.mapping.holder.Matrix4f() : new org.mtr.mapping.holder.Matrix4f(matrixStack.peek().getPositionMatrix());
+		                                                                                                                    ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:154: error: package MultiBufferSource does not exist
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                       ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:154: error: cannot find symbol
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                                                                    ^
+  symbol:   variable MultiBufferSource
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:154: error: cannot find symbol
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                                                                                                ^
+  symbol:   variable Tesselator
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:155: error: cannot find symbol
+			getInstance().textRenderer.draw(mutableText.data, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			                                                                                                                              ^
+  symbol:   variable TextLayerType
+  location: class Font
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:155: error: cannot find symbol
+			getInstance().textRenderer.draw(mutableText.data, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			             ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:155: error: cannot find symbol
+			getInstance().textRenderer.draw(mutableText.data, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			                                                                                  ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:167: error: package MultiBufferSource does not exist
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                       ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:167: error: cannot find symbol
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                                                                    ^
+  symbol:   variable MultiBufferSource
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:167: error: cannot find symbol
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                                                                                                ^
+  symbol:   variable Tesselator
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:168: error: cannot find symbol
+			getInstance().textRenderer.draw(orderedText.data, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			                                                                                                                              ^
+  symbol:   variable TextLayerType
+  location: class Font
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:168: error: cannot find symbol
+			getInstance().textRenderer.draw(orderedText.data, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			             ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:168: error: cannot find symbol
+			getInstance().textRenderer.draw(orderedText.data, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			                                                                                  ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:180: error: package MultiBufferSource does not exist
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                       ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:180: error: cannot find symbol
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                                                                    ^
+  symbol:   variable MultiBufferSource
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:180: error: cannot find symbol
+			final MultiBufferSource.Immediate immediate = drawContext == null ? MultiBufferSource.immediate(Tesselator.getInstance().getBuffer()) : drawContext.getVertexConsumers();
+			                                                                                                ^
+  symbol:   variable Tesselator
+  location: class GraphicsHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:181: error: cannot find symbol
+			getInstance().textRenderer.draw(text, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			                                                                                                                  ^
+  symbol:   variable TextLayerType
+  location: class Font
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:181: error: cannot find symbol
+			getInstance().textRenderer.draw(text, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			             ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:181: error: cannot find symbol
+			getInstance().textRenderer.draw(text, x, y, color, shadow, matrixStack.peek().getPositionMatrix(), immediate, Font.TextLayerType.NORMAL, 0, light);
+			                                                                      ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:193: error: cannot find symbol
+			drawContext.drawCenteredTextWithShadow(getInstance().textRenderer, text, centerX, y, color);
+			                                                    ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:200: error: cannot find symbol
+			drawContext.drawCenteredTextWithShadow(getInstance().textRenderer, text.data, centerX, y, color);
+			                                                    ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:206: error: cannot find symbol
+		return getInstance().textRenderer.getWidth(mutableText.data);
+		                    ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:211: error: cannot find symbol
+		return getInstance().textRenderer.getWidth(orderedText.data);
+		                    ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:216: error: cannot find symbol
+		return getInstance().textRenderer.getWidth(text);
+		                    ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:221: error: cannot find symbol
+		return getInstance().textRenderer.wrapLines(mutableText.data, width).stream().map(OrderedText::new).collect(Collectors.toList());
+		                    ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:245: error: cannot find symbol
+				final PoseStack.Entry entry = matrixStack.peek();
+				               ^
+  symbol:   class Entry
+  location: class PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:245: error: cannot find symbol
+				final PoseStack.Entry entry = matrixStack.peek();
+				                                         ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:249: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x1, y1, z1).color(r, g, b, a).normal(matrix3f, 0, 1, 0).next();
+				              ^
+  symbol:   method vertex(Matrix4f,float,float,float)
+  location: variable vertexConsumer of type VertexConsumer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:250: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x2, y2, z2).color(r, g, b, a).normal(matrix3f, 0, 1, 0).next();
+				              ^
+  symbol:   method vertex(Matrix4f,float,float,float)
+  location: variable vertexConsumer of type VertexConsumer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:267: error: cannot find symbol
+				final PoseStack.Entry entry = matrixStack.peek();
+				               ^
+  symbol:   class Entry
+  location: class PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:267: error: cannot find symbol
+				final PoseStack.Entry entry = matrixStack.peek();
+				                                         ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:271: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x1, y1, z1).color(r, g, b, a).texture(u1, v2).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				                                                                                                    ^
+  symbol:   variable DEFAULT_UV
+  location: class OverlayTexture
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:271: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x1, y1, z1).color(r, g, b, a).texture(u1, v2).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				              ^
+  symbol:   method vertex(Matrix4f,float,float,float)
+  location: variable vertexConsumer of type VertexConsumer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:272: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x2, y2, z2).color(r, g, b, a).texture(u2, v2).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				                                                                                                    ^
+  symbol:   variable DEFAULT_UV
+  location: class OverlayTexture
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:272: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x2, y2, z2).color(r, g, b, a).texture(u2, v2).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				              ^
+  symbol:   method vertex(Matrix4f,float,float,float)
+  location: variable vertexConsumer of type VertexConsumer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:273: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x3, y3, z3).color(r, g, b, a).texture(u2, v1).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				                                                                                                    ^
+  symbol:   variable DEFAULT_UV
+  location: class OverlayTexture
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:273: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x3, y3, z3).color(r, g, b, a).texture(u2, v1).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				              ^
+  symbol:   method vertex(Matrix4f,float,float,float)
+  location: variable vertexConsumer of type VertexConsumer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:274: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x4, y4, z4).color(r, g, b, a).texture(u1, v1).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				                                                                                                    ^
+  symbol:   variable DEFAULT_UV
+  location: class OverlayTexture
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GraphicsHolder.java:274: error: cannot find symbol
+				vertexConsumer.vertex(matrix4f, x4, y4, z4).color(r, g, b, a).texture(u1, v1).overlay(OverlayTexture.DEFAULT_UV).light(light).normal(matrix3f, x, y, z).next();
+				              ^
+  symbol:   method vertex(Matrix4f,float,float,float)
+  location: variable vertexConsumer of type VertexConsumer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:56: error: cannot find symbol
+					GL33.glVertexAttrib3f(vertexAttributeType.location, position.getX(), position.getY(), position.getZ());
+					                                                            ^
+  symbol:   method getX()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:56: error: cannot find symbol
+					GL33.glVertexAttrib3f(vertexAttributeType.location, position.getX(), position.getY(), position.getZ());
+					                                                                             ^
+  symbol:   method getY()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:56: error: cannot find symbol
+					GL33.glVertexAttrib3f(vertexAttributeType.location, position.getX(), position.getY(), position.getZ());
+					                                                                                              ^
+  symbol:   method getZ()
+  location: variable position of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:96: error: cannot find symbol
+					GL33.glVertexAttrib3f(vertexAttributeType.location, normal.getX(), normal.getY(), normal.getZ());
+					                                                          ^
+  symbol:   method getX()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:96: error: cannot find symbol
+					GL33.glVertexAttrib3f(vertexAttributeType.location, normal.getX(), normal.getY(), normal.getZ());
+					                                                                         ^
+  symbol:   method getY()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:96: error: cannot find symbol
+					GL33.glVertexAttrib3f(vertexAttributeType.location, normal.getX(), normal.getY(), normal.getZ());
+					                                                                                        ^
+  symbol:   method getZ()
+  location: variable normal of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:110: error: cannot find symbol
+						final ShaderInstance shaderProgram = RenderSystem.getShader();
+						      ^
+  symbol:   class ShaderInstance
+  location: class VertexAttributeState
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/vertex/VertexAttributeState.java:110: error: cannot find symbol
+						final ShaderInstance shaderProgram = RenderSystem.getShader();
+						                                                 ^
+  symbol:   method getShader()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:27: error: cannot find symbol
+			final Obj sourceObj = ObjReader.read(IOUtils.toInputStream(objString, StandardCharsets.UTF_8));
+			      ^
+  symbol:   class Obj
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:27: error: cannot find symbol
+			final Obj sourceObj = ObjReader.read(IOUtils.toInputStream(objString, StandardCharsets.UTF_8));
+			                      ^
+  symbol:   variable ObjReader
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:29: error: cannot find symbol
+			final Map<String, Mtl> materials = new HashMap<>();
+			                  ^
+  symbol:   class Mtl
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:32: error: cannot find symbol
+					MtlReader.read(IOUtils.toInputStream(mtlResolver.apply(mtlFileName.replace("\\\\", "/").replace("\\", "/")), StandardCharsets.UTF_8)).forEach(mtl -> materials.put(mtl.getName(), mtl));
+					^
+  symbol:   variable MtlReader
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:39: error: cannot find symbol
+				ObjSplitting.splitByGroups(sourceObj).forEach((key, obj) -> result.put(key, loadModel(obj, materials, textureResolver, atlasManager)));
+				^
+  symbol:   variable ObjSplitting
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:53: error: cannot find symbol
+		final Map<String, Obj> materialGroups = ObjSplitting.splitByMaterialGroups(sourceObj);
+		                  ^
+  symbol:   class Obj
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:53: error: cannot find symbol
+		final Map<String, Obj> materialGroups = ObjSplitting.splitByMaterialGroups(sourceObj);
+		                                        ^
+  symbol:   variable ObjSplitting
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:67: error: cannot find symbol
+					final Mtl objMaterial = materials.getOrDefault(key, null);
+					      ^
+  symbol:   class Mtl
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:77: error: cannot find symbol
+						final FloatTuple kd = objMaterial.getKd();
+						      ^
+  symbol:   class FloatTuple
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:85: error: cannot find symbol
+				final Obj renderObjMesh = ObjUtils.convertToRenderable(obj);
+				      ^
+  symbol:   class Obj
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:85: error: cannot find symbol
+				final Obj renderObjMesh = ObjUtils.convertToRenderable(obj);
+				                          ^
+  symbol:   variable ObjUtils
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:89: error: cannot find symbol
+					final FloatTuple pos = renderObjMesh.getVertex(i);
+					      ^
+  symbol:   class FloatTuple
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:90: error: cannot find symbol
+					final FloatTuple normal;
+					      ^
+  symbol:   class FloatTuple
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:91: error: cannot find symbol
+					final FloatTuple uv;
+					      ^
+  symbol:   class FloatTuple
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:111: error: cannot find symbol
+					final ObjFace face = renderObjMesh.getFace(i);
+					      ^
+  symbol:   class ObjFace
+  location: class ObjModelLoader
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:154: error: incompatible types: String cannot be converted to Identifier
+			return new Identifier(result);
+			                      ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:167: error: constructor Identifier in class org.mtr.mapping.holder.Identifier cannot be applied to given types;
+		return new Identifier(baseFile.getNamespace(), FileSystems.getDefault().getPath(baseFile.getPath()).getParent().resolve(result).normalize().toString().replace('\\', '/'));
+		       ^
+  required: net.minecraft.resources.Identifier
+  found:    String,String
+  reason: actual and formal argument lists differ in length
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:200: error: method does not override or implement a method from a supertype
+		@Override
+		^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:205: error: method does not override or implement a method from a supertype
+		@Override
+		^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:210: error: method does not override or implement a method from a supertype
+		@Override
+		^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:215: error: method does not override or implement a method from a supertype
+		@Override
+		^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:220: error: method does not override or implement a method from a supertype
+		@Override
+		^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/obj/ObjModelLoader.java:225: error: method does not override or implement a method from a supertype
+		@Override
+		^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:51: error: cannot find symbol
+			shaderTextures[i] = RenderSystem.getShaderTexture(i);
+			                                ^
+  symbol:   method getShaderTexture(int)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:64: error: cannot find symbol
+		currentShaderProgram = RenderSystem.getShader();
+		                                   ^
+  symbol:   method getShader()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:78: error: cannot find symbol
+		RenderSystem.setShader(() -> currentShaderProgram);
+		            ^
+  symbol:   method setShader(()->curren[...]ogram)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:80: error: cannot find symbol
+			RenderSystem.setShaderTexture(i, shaderTextures[i]);
+			            ^
+  symbol:   method setShaderTexture(int,int)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:87: error: cannot find symbol
+		RenderSystem.depthMask(depthMask);
+		            ^
+  symbol:   method depthMask(boolean)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:88: error: cannot find symbol
+		RenderSystem.depthFunc(depthFunc);
+		            ^
+  symbol:   method depthFunc(int)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:97: error: cannot find symbol
+			RenderSystem.enableBlend();
+			            ^
+  symbol:   method enableBlend()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:99: error: cannot find symbol
+			RenderSystem.disableBlend();
+			            ^
+  symbol:   method disableBlend()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:105: error: cannot find symbol
+			RenderSystem.enableDepthTest();
+			            ^
+  symbol:   method enableDepthTest()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:107: error: cannot find symbol
+			RenderSystem.disableDepthTest();
+			            ^
+  symbol:   method disableDepthTest()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:113: error: cannot find symbol
+			RenderSystem.enableCull();
+			            ^
+  symbol:   method enableCull()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/GlStateTracker.java:115: error: cannot find symbol
+			RenderSystem.disableCull();
+			            ^
+  symbol:   method disableCull()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/Utilities.java:54: error: cannot find symbol
+		return new Vector3f(vector3f.getX(), vector3f.getY(), vector3f.getZ());
+		                            ^
+  symbol:   method getX()
+  location: variable vector3f of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/Utilities.java:54: error: cannot find symbol
+		return new Vector3f(vector3f.getX(), vector3f.getY(), vector3f.getZ());
+		                                             ^
+  symbol:   method getY()
+  location: variable vector3f of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/tool/Utilities.java:54: error: cannot find symbol
+		return new Vector3f(vector3f.getX(), vector3f.getY(), vector3f.getZ());
+		                                                              ^
+  symbol:   method getZ()
+  location: variable vector3f of type Vector3f
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/PatchingResourceProvider.java:29: error: Identifier(String,String) has private access in Identifier
+		final Identifier newIdentifier = identifier.getPath().contains("_modelmat") ? new Identifier(identifier.getNamespace(), identifier.getPath().replace("_modelmat", "")) : identifier;
+		                                                                              ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/PatchingResourceProvider.java:36: error: cannot find symbol
+				final InputStream inputStream = resource.get().getInputStream();
+				                                              ^
+  symbol:   method getInputStream()
+  location: class Resource
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/PatchingResourceProvider.java:58: error: cannot find symbol
+				return Optional.of(new Resource(resource.get().getPack(), () -> new ByteArrayInputStream(returningContent.getBytes(StandardCharsets.UTF_8))));
+				                                              ^
+  symbol:   method getPack()
+  location: class Resource
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:24: error: cannot find symbol
+	private static final VertexFormatElement MINECRAFT_ELEMENT_MATRIX = new VertexFormatElement(0, VertexFormatElement.ComponentType.FLOAT, VertexFormatElement.Type.GENERIC, 16);
+	                                                                                                                  ^
+  symbol:   variable ComponentType
+  location: class VertexFormatElement
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:24: error: cannot find symbol
+	private static final VertexFormatElement MINECRAFT_ELEMENT_MATRIX = new VertexFormatElement(0, VertexFormatElement.ComponentType.FLOAT, VertexFormatElement.Type.GENERIC, 16);
+	                                                                                                                                                           ^
+  symbol:   variable Type
+  location: class VertexFormatElement
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:33: error: cannot find symbol
+			.put("Padding", DefaultVertexFormat.PADDING_ELEMENT)
+			                                   ^
+  symbol:   variable PADDING_ELEMENT
+  location: class DefaultVertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:31: error: cannot find symbol
+			.put("Normal", DefaultVertexFormat.NORMAL_ELEMENT)
+			                                  ^
+  symbol:   variable NORMAL_ELEMENT
+  location: class DefaultVertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:30: error: cannot find symbol
+			.put("UV2", DefaultVertexFormat.LIGHT_ELEMENT)
+			                               ^
+  symbol:   variable LIGHT_ELEMENT
+  location: class DefaultVertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:29: error: cannot find symbol
+			.put("UV1", DefaultVertexFormat.OVERLAY_ELEMENT)
+			                               ^
+  symbol:   variable OVERLAY_ELEMENT
+  location: class DefaultVertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:28: error: cannot find symbol
+			.put("UV0", DefaultVertexFormat.UV_ELEMENT)
+			                               ^
+  symbol:   variable UV_ELEMENT
+  location: class DefaultVertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:27: error: cannot find symbol
+			.put("Color", DefaultVertexFormat.COLOR_ELEMENT)
+			                                 ^
+  symbol:   variable COLOR_ELEMENT
+  location: class DefaultVertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:26: error: cannot find symbol
+			.put("Position", DefaultVertexFormat.POSITION_ELEMENT)
+			                                    ^
+  symbol:   variable POSITION_ELEMENT
+  location: class DefaultVertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:41: error: cannot find symbol
+		shaders.values().forEach(ShaderInstance::close);
+		                         ^
+  symbol:   variable ShaderInstance
+  location: class ShaderManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:51: error: cannot find symbol
+			shaders.put(shaderName, new ShaderInstance(resourceManager, shaderName, MINECRAFT_VERTEX_FORMAT_BLOCK));
+			                            ^
+  symbol:   class ShaderInstance
+  location: class ShaderManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:58: error: cannot find symbol
+		final ShaderInstance shaderProgram;
+		      ^
+  symbol:   class ShaderInstance
+  location: class ShaderManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:63: error: cannot find symbol
+			materialProperties.getBlazeRenderType().startDrawing();
+			                                       ^
+  symbol:   method startDrawing()
+  location: class RenderLayer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:64: error: cannot find symbol
+			shaderProgram = RenderSystem.getShader();
+			                            ^
+  symbol:   method getShader()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:72: error: cannot find symbol
+			shaderProgram.addSampler("Sampler" + i, RenderSystem.getShaderTexture(i));
+			                                                    ^
+  symbol:   method getShaderTexture(int)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:75: error: cannot find symbol
+			shaderProgram.modelViewMat.set(Utilities.copy(new Matrix4f(RenderSystem.getModelViewMatrix())).data);
+			                                                                       ^
+  symbol:   method getModelViewMatrix()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:78: error: cannot find symbol
+			shaderProgram.projectionMat.set(RenderSystem.getProjectionMatrix());
+			                                            ^
+  symbol:   method getProjectionMatrix()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:81: error: cannot find symbol
+			shaderProgram.viewRotationMat.set(RenderSystem.getInverseViewRotationMatrix());
+			                                              ^
+  symbol:   method getInverseViewRotationMatrix()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:84: error: cannot find symbol
+			shaderProgram.colorModulator.set(RenderSystem.getShaderColor());
+			                                             ^
+  symbol:   method getShaderColor()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:87: error: cannot find symbol
+			shaderProgram.fogStart.set(RenderSystem.getShaderFogStart());
+			                                       ^
+  symbol:   method getShaderFogStart()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:90: error: cannot find symbol
+			shaderProgram.fogEnd.set(RenderSystem.getShaderFogEnd());
+			                                     ^
+  symbol:   method getShaderFogEnd()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:93: error: cannot find symbol
+			shaderProgram.fogColor.set(RenderSystem.getShaderFogColor());
+			                                       ^
+  symbol:   method getShaderFogColor()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:96: error: cannot find symbol
+			shaderProgram.fogShape.set(RenderSystem.getShaderFogShape().getId());
+			                                       ^
+  symbol:   method getShaderFogShape()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:99: error: cannot find symbol
+			shaderProgram.textureMat.set(RenderSystem.getTextureMatrix());
+			                                         ^
+  symbol:   method getTextureMatrix()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:102: error: cannot find symbol
+			shaderProgram.gameTime.set(RenderSystem.getShaderGameTime());
+			                                       ^
+  symbol:   method getShaderGameTime()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:115: error: cannot find symbol
+			final ShaderInstance shaderProgram = RenderSystem.getShader();
+			      ^
+  symbol:   class ShaderInstance
+  location: class ShaderManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:115: error: cannot find symbol
+			final ShaderInstance shaderProgram = RenderSystem.getShader();
+			                                                 ^
+  symbol:   method getShader()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/shader/ShaderManager.java:118: error: cannot find symbol
+				shaderProgram.modelViewMat.set(RenderSystem.getModelViewMatrix());
+				                                           ^
+  symbol:   method getModelViewMatrix()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:18: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:20: error: cannot find symbol
+		super.writeNbt(nbt);
+		     ^
+  symbol: method writeNbt(CompoundTag)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:21: error: incompatible types: CompoundTag cannot be converted to Map<String,Tag>
+		writeCompoundTag(new CompoundTag(nbt));
+		                                 ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:25: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:27: error: cannot find symbol
+		super.readNbt(nbt);
+		     ^
+  symbol: method readNbt(CompoundTag)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:28: error: incompatible types: CompoundTag cannot be converted to Map<String,Tag>
+		readCompoundTag(new CompoundTag(nbt));
+		                                ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:40: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:46: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:48: error: cannot find symbol
+		return createNbt();
+		       ^
+  symbol:   method createNbt()
+  location: class BlockEntityExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:59: error: cannot find symbol
+		final net.minecraft.world.level.block.state.BlockState blockState = getCachedState();
+		                                                                    ^
+  symbol:   method getCachedState()
+  location: class BlockEntityExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:60: error: cannot find symbol
+		if (world != null && !world.isClient && blockState != null) {
+		    ^
+  symbol:   variable world
+  location: class BlockEntityExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:60: error: cannot find symbol
+		if (world != null && !world.isClient && blockState != null) {
+		                      ^
+  symbol:   variable world
+  location: class BlockEntityExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:61: error: cannot find symbol
+			world.updateListeners(pos, blockState, blockState, net.minecraft.world.level.block.Block.NOTIFY_LISTENERS);
+			                      ^
+  symbol:   variable pos
+  location: class BlockEntityExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:61: error: cannot find symbol
+			world.updateListeners(pos, blockState, blockState, net.minecraft.world.level.block.Block.NOTIFY_LISTENERS);
+			                                                                                        ^
+  symbol:   variable NOTIFY_LISTENERS
+  location: class Block
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityExtension.java:61: error: cannot find symbol
+			world.updateListeners(pos, blockState, blockState, net.minecraft.world.level.block.Block.NOTIFY_LISTENERS);
+			^
+  symbol:   variable world
+  location: class BlockEntityExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistryClient.java:36: error: cannot find symbol
+		ClientTickEvents.START_WORLD_TICK.register(clientWorld -> consumer.accept(new ClientWorld(clientWorld)));
+		                ^
+  symbol:   variable START_WORLD_TICK
+  location: class ClientTickEvents
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistryClient.java:41: error: cannot find symbol
+		ClientTickEvents.END_WORLD_TICK.register(clientWorld -> consumer.accept(new ClientWorld(clientWorld)));
+		                ^
+  symbol:   variable END_WORLD_TICK
+  location: class ClientTickEvents
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistryClient.java:66: error: package HudRenderCallback does not exist
+		HudRenderCallback.EVENT.register((drawContext, tickDelta) -> GraphicsHolder.createInstanceSafe(drawContext, consumer));
+		                 ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistryClient.java:71: error: Identifier(String,String) has private access in Identifier
+		final Identifier identifier = new Identifier(Integer.toHexString(new Random().nextInt()), "resource");
+		                              ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistryClient.java:72: error: <anonymous org.mtr.mapping.registry.EventRegistryClient$1> is not abstract and does not override abstract method onResourceManagerReload(ResourceManager) in ResourceManagerReloadListener
+		ResourceManagerHelper.get(PackType.CLIENT_RESOURCES).registerReloadListener(new SimpleSynchronousResourceReloadListener() {
+		                                                                                                                          ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistryClient.java:80: error: method does not override or implement a method from a supertype
+			@Override
+			^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityExtension.java:17: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityExtension.java:22: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityExtension.java:28: error: cannot find symbol
+		super.setPosition(x, y, z);
+		     ^
+  symbol: method setPosition(double,double,double)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistry.java:51: error: cannot find symbol
+		ServerTickEvents.START_WORLD_TICK.register(serverWorld -> consumer.accept(new ServerWorld(serverWorld)));
+		                ^
+  symbol:   variable START_WORLD_TICK
+  location: class ServerTickEvents
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistry.java:56: error: cannot find symbol
+		ServerTickEvents.END_WORLD_TICK.register(serverWorld -> consumer.accept(new ServerWorld(serverWorld)));
+		                ^
+  symbol:   variable END_WORLD_TICK
+  location: class ServerTickEvents
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/EventRegistry.java:71: error: incompatible types: incompatible parameter types in lambda expression
+		ServerChunkEvents.CHUNK_LOAD.register((serverWorld, worldChunk) -> consumer.accept(new ServerWorld(serverWorld), new WorldChunk(worldChunk)));
+		                                      ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/CommandBuilder.java:31: error: cannot find symbol
+		argumentBuilder = argumentBuilder.requires(serverCommandSource -> serverCommandSource.hasPermissionLevel(permissionLevel));
+		                                                                                     ^
+  symbol:   method hasPermissionLevel(int)
+  location: variable serverCommandSource of type CommandSourceStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/CommandBuilder.java:93: error: cannot find symbol
+			context.getSource().sendFeedback(() -> Component.translatable(message, translatableArguments), broadcastToOps);
+			                   ^
+  symbol:   method sendFeedback(()->Compon[...]ents),boolean)
+  location: class CommandSourceStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/CommandBuilder.java:98: error: cannot find symbol
+			context.getSource().sendError(Component.translatable(message, translatableArguments));
+			                   ^
+  symbol:   method sendError(MutableComponent)
+  location: class CommandSourceStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/CommandBuilder.java:108: error: cannot find symbol
+			return new World(context.getSource().getWorld());
+			                                    ^
+  symbol:   method getWorld()
+  location: class CommandSourceStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:76: error: cannot find symbol
+			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(blockItemExtension));
+			^
+  symbol:   variable ItemGroupEvents
+  location: class Registry
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:76: error: cannot find symbol
+			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(blockItemExtension));
+			                                                            ^
+  symbol:   variable ITEM_GROUP
+  location: class Registries
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:86: error: cannot find symbol
+			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(item.data));
+			^
+  symbol:   variable ItemGroupEvents
+  location: class Registry
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:86: error: cannot find symbol
+			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(item.data));
+			                                                            ^
+  symbol:   variable ITEM_GROUP
+  location: class Registries
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:100: error: cannot find symbol
+		final net.minecraft.world.entity.EntityType<T> entityType = FabricEntityTypeBuilder.create(MobCategory.MISC, getEntityFactory(function)).dimensions(EntityDimensions.fixed(width, height)).build();
+		                                                            ^
+  symbol:   variable FabricEntityTypeBuilder
+  location: class Registry
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:123: error: cannot find symbol
+		final CreativeModeTab itemGroup = FabricItemGroup.builder().icon(() -> iconSupplier.get().data).displayName(Component.translatable(String.format("itemGroup.%s.%s", identifier.data.getNamespace(), identifier.data.getPath()))).build();
+		                                  ^
+  symbol:   variable FabricItemGroup
+  location: class Registry
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:124: error: cannot find symbol
+		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.ITEM_GROUP, identifier.data, itemGroup));
+		                                                                                  ^
+  symbol:   variable ITEM_GROUP
+  location: class BuiltInRegistries
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:130: error: cannot find symbol
+		final net.minecraft.sounds.SoundEvent soundEvent = net.minecraft.sounds.SoundEvent.of(identifier.data);
+		                                                                                  ^
+  symbol:   method of(Identifier)
+  location: class SoundEvent
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:150: error: method registerGlobalReceiver in class ServerPlayNetworking cannot be applied to given types;
+		ServerPlayNetworking.registerGlobalReceiver(identifier.data, (server, player, handler, buf, responseSender) -> PacketBufferReceiver.receive(buf, packetBufferReceiver -> {
+		                    ^
+  required: Type<T>,PlayPayloadHandler<T>
+  found:    Identifier,(server,pl[...]cute)
+  reason: cannot infer type-variable(s) T
+    (argument mismatch; Identifier cannot be converted to Type<T>)
+  where T is a type-variable:
+    T extends CustomPacketPayload declared in method <T>registerGlobalReceiver(Type<T>,PlayPayloadHandler<T>)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:166: error: cannot find symbol
+			final PacketBufferSender packetBufferSender = new PacketBufferSender(PacketByteBufs::create);
+			                                                                     ^
+  symbol:   variable PacketByteBufs
+  location: class Registry
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:169: error: cannot find symbol
+			packetBufferSender.send(byteBuf -> ServerPlayNetworking.send(serverPlayerEntity.data, packetsIdentifier.data, byteBuf instanceof FriendlyByteBuf ? (FriendlyByteBuf) byteBuf : new FriendlyByteBuf(byteBuf)), serverPlayerEntity.getServerMapped()::execute);
+			                                                                                                                                                                                                                                ^
+  symbol:   method getServerMapped()
+  location: variable serverPlayerEntity of type ServerPlayerEntity
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:169: error: method send in class ServerPlayNetworking cannot be applied to given types;
+			packetBufferSender.send(byteBuf -> ServerPlayNetworking.send(serverPlayerEntity.data, packetsIdentifier.data, byteBuf instanceof FriendlyByteBuf ? (FriendlyByteBuf) byteBuf : new FriendlyByteBuf(byteBuf)), serverPlayerEntity.getServerMapped()::execute);
+			                                                       ^
+  required: ServerPlayer,CustomPacketPayload
+  found:    ServerPlayer,Identifier,byteBuf in[...]eBuf)
+  reason: actual and formal argument lists differ in length
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:45: error: <T,S>register(BlockEntityType<? extends T>,BlockEntityRendererProvider<T,S>) has private access in BlockEntityRenderers
+		objectsToRegister.add(() -> BlockEntityRenderers.register(blockEntityType.get().data, context -> rendererInstance.apply(new BlockEntityRenderer.Argument(context))));
+		                                                ^
+  where T,S are type-variables:
+    T extends BlockEntity declared in method <T,S>register(BlockEntityType<? extends T>,BlockEntityRendererProvider<T,S>)
+    S extends BlockEntityRenderState declared in method <T,S>register(BlockEntityType<? extends T>,BlockEntityRendererProvider<T,S>)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:45: error: incompatible types: cannot infer type-variable(s) T#1,S
+		objectsToRegister.add(() -> BlockEntityRenderers.register(blockEntityType.get().data, context -> rendererInstance.apply(new BlockEntityRenderer.Argument(context))));
+		                                                         ^
+    (argument mismatch; bad return type in lambda expression
+      org.mtr.mapping.mapper.BlockEntityRenderer<U> cannot be converted to net.minecraft.client.renderer.blockentity.BlockEntityRenderer<T#1,S>)
+  where T#1,S,U,T#2 are type-variables:
+    T#1 extends BlockEntity declared in method <T#1,S>register(BlockEntityType<? extends T#1>,BlockEntityRendererProvider<T#1,S>)
+    S extends BlockEntityRenderState declared in method <T#1,S>register(BlockEntityType<? extends T#1>,BlockEntityRendererProvider<T#1,S>)
+    U extends BlockEntityExtension declared in method <T#2,U>registerBlockEntityRenderer(T#2,Function<Argument,org.mtr.mapping.mapper.BlockEntityRenderer<U>>)
+    T#2 extends BlockEntityTypeRegistryObject<U> declared in method <T#2,U>registerBlockEntityRenderer(T#2,Function<Argument,org.mtr.mapping.mapper.BlockEntityRenderer<U>>)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:50: error: incompatible types: cannot infer type-variable(s) E
+		objectsToRegister.add(() -> EntityRendererRegistry.register(entityType.get().data, dispatcher -> rendererInstance.apply(new EntityRenderer.Argument(dispatcher))));
+		                                                           ^
+    (argument mismatch; bad return type in lambda expression
+      org.mtr.mapping.mapper.EntityRenderer<U> cannot be converted to net.minecraft.client.renderer.entity.EntityRenderer<E,?>)
+  where E,U,T are type-variables:
+    E extends Entity declared in method <E>register(EntityType<? extends E>,EntityRendererProvider<E>)
+    U extends EntityExtension declared in method <T,U>registerEntityRenderer(T,Function<Argument,org.mtr.mapping.mapper.EntityRenderer<U>>)
+    T extends EntityTypeRegistryObject<U> declared in method <T,U>registerEntityRenderer(T,Function<Argument,org.mtr.mapping.mapper.EntityRenderer<U>>)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:55: error: cannot find symbol
+		ParticleFactoryRegistry.getInstance().register(particleTypeRegistryObject.get().data, spriteProvider -> factory.apply(new SpriteProvider(spriteProvider)));
+		^
+  symbol:   variable ParticleFactoryRegistry
+  location: class RegistryClient
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:60: error: package BlockRenderLayerMap does not exist
+		objectsToRegister.add(() -> BlockRenderLayerMap.INSTANCE.putBlock(block.get().data, renderLayer.data));
+		                                               ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:65: error: incompatible types: String cannot be converted to Category
+		return new KeyBinding(KeyBindingHelper.registerKeyBinding(new net.minecraft.client.KeyMapping(translationKey, InputConstants.Type.KEYSYM, key, categoryKey)));
+		                                                                                                                                               ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:65: error: cannot find symbol
+		return new KeyBinding(KeyBindingHelper.registerKeyBinding(new net.minecraft.client.KeyMapping(translationKey, InputConstants.Type.KEYSYM, key, categoryKey)));
+		                      ^
+  symbol:   variable KeyBindingHelper
+  location: class RegistryClient
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:74: error: package ColorProviderRegistry does not exist
+		ColorProviderRegistry.BLOCK.register((blockState, blockRenderView, blockPos, tintIndex) -> blockColorProvider.getColor2(new BlockState(blockState), blockRenderView == null ? null : new BlockRenderView(blockRenderView), blockPos == null ? null : new BlockPos(blockPos), tintIndex), newBlocks);
+		                     ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:83: error: package ColorProviderRegistry does not exist
+		ColorProviderRegistry.ITEM.register((itemStack, tintIndex) -> itemColorProvider.getColor2(new ItemStack(itemStack), tintIndex), newItems);
+		                     ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:88: error: cannot find symbol
+		ItemProperties.register(item.get().data, identifier.data, (itemStack, clientWorld, livingEntity, seed) -> modelPredicateProvider.call(new ItemStack(itemStack), clientWorld == null ? null : new ClientWorld(clientWorld), livingEntity == null ? null : new LivingEntity(livingEntity)));
+		^
+  symbol:   variable ItemProperties
+  location: class RegistryClient
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:93: error: method registerGlobalReceiver in class ClientPlayNetworking cannot be applied to given types;
+		ClientPlayNetworking.registerGlobalReceiver(identifier.data, (client, handler, buf, responseSender) -> PacketBufferReceiver.receive(buf, packetBufferReceiver -> {
+		                    ^
+  required: Type<T>,PlayPayloadHandler<T>
+  found:    Identifier,(client,ha[...]cute)
+  reason: cannot infer type-variable(s) T
+    (argument mismatch; Identifier cannot be converted to Type<T>)
+  where T is a type-variable:
+    T extends CustomPacketPayload declared in method <T>registerGlobalReceiver(Type<T>,PlayPayloadHandler<T>)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:104: error: cannot find symbol
+			final PacketBufferSender packetBufferSender = new PacketBufferSender(PacketByteBufs::create);
+			                                                                     ^
+  symbol:   variable PacketByteBufs
+  location: class RegistryClient
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:107: error: method send in class ClientPlayNetworking cannot be applied to given types;
+			packetBufferSender.send(byteBuf -> ClientPlayNetworking.send(registry.packetsIdentifier.data, byteBuf instanceof FriendlyByteBuf ? (FriendlyByteBuf) byteBuf : new FriendlyByteBuf(byteBuf)), MinecraftClient.getInstance()::execute);
+			                                                       ^
+  required: CustomPacketPayload
+  found:    Identifier,byteBuf in[...]eBuf)
+  reason: actual and formal argument lists differ in length
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:17: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:27: error: not an enclosing class: BlockEntityRenderer
+		return net.minecraft.client.renderer.blockentity.BlockEntityRenderer.super.rendersOutsideBoundingBox(blockEntity);
+		                                                                    ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:31: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:38: error: not an enclosing class: BlockEntityRenderer
+		return net.minecraft.client.renderer.blockentity.BlockEntityRenderer.super.getRenderDistance();
+		                                                                    ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:42: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:49: error: not an enclosing class: BlockEntityRenderer
+		return net.minecraft.client.renderer.blockentity.BlockEntityRenderer.super.isInRenderDistance(blockEntity, position.data);
+		                                                                    ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockEntityRenderer.java:53: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityRenderer.java:18: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityRenderer.java:27: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityRenderer.java:36: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityRenderer.java:43: error: cannot find symbol
+		return super.shouldRender(entity, frustum.data, x, y, z);
+		       ^
+  symbol:   variable super
+  location: class EntityRenderer<T>
+  where T is a type-variable:
+    T extends EntityExtension declared in class EntityRenderer
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ParticleFactoryExtension.java:37: error: cannot find symbol
+			final SpriteBillboardParticle spriteBillboardParticle = createSpriteBillboardParticle.create(new ClientWorld(clientWorld), x, y, z, velocityX, velocityY, velocityZ);
+			      ^
+  symbol:   class SpriteBillboardParticle
+  location: class ParticleFactoryExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:25: error: cannot find symbol
+		super(x, y, new Text((showMessage ? message.data : net.minecraft.network.chat.Component.empty())), new TextRenderer(MinecraftClient.getInstance().data.textRenderer), false, Callback.EMPTY);
+		                                                                                                                                                      ^
+  symbol:   variable textRenderer
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:25: error: cannot find symbol
+		super(x, y, new Text((showMessage ? message.data : net.minecraft.network.chat.Component.empty())), new TextRenderer(MinecraftClient.getInstance().data.textRenderer), false, Callback.EMPTY);
+		                                                                                                                                                                             ^
+  symbol:   variable Callback
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:26: error: cannot find symbol
+		this.width = width;
+		    ^
+  symbol: variable width
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:27: error: cannot find symbol
+		this.height = height;
+		    ^
+  symbol: variable height
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:34: error: cannot find symbol
+			super.renderWidget(graphicsHolder.drawContext, mouseX, mouseY, delta);
+			^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:39: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:45: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:52: error: cannot find symbol
+		return super.mouseScrolled(mouseX, mouseY, 0, amount);
+		       ^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:56: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:58: error: cannot find symbol
+		super.onPress2();
+		^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:59: error: cannot find symbol
+		onPress.accept(isChecked2());
+		               ^
+  symbol:   method isChecked2()
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:64: error: cannot find symbol
+		if (checked != isChecked2()) {
+		               ^
+  symbol:   method isChecked2()
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:65: error: cannot find symbol
+			super.onPress2();
+			^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:71: error: cannot find symbol
+		return super.getX();
+		       ^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:76: error: cannot find symbol
+		return super.getY();
+		       ^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:81: error: cannot find symbol
+		super.setX(x);
+		^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:86: error: cannot find symbol
+		super.setY(y);
+		^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:90: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/CheckboxWidgetExtension.java:92: error: cannot find symbol
+		return super.isHovered();
+		       ^
+  symbol:   variable super
+  location: class CheckboxWidgetExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ResourceManagerHelper.java:46: error: cannot find symbol
+			Minecraft.getInstance().getResourceManager().getAllResources(identifier.data).forEach(resource -> readResource(resource, consumer));
+			                                            ^
+  symbol:   method getAllResources(Identifier)
+  location: interface ResourceManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ResourceManagerHelper.java:56: error: cannot find symbol
+					.findAllResources(path, identifier -> true)
+					^
+  symbol:   method findAllResources(String,(identifier)->true)
+  location: interface ResourceManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ResourceManagerHelper.java:64: error: cannot find symbol
+		try (final InputStream inputStream = resource.getInputStream()) {
+		                                             ^
+  symbol:   method getInputStream()
+  location: variable resource of type Resource
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ResourceManagerHelper.java:73: error: cannot find symbol
+		return DetectedVersion.create().getResourceVersion(PackType.CLIENT_RESOURCES);
+		                      ^
+  symbol:   method create()
+  location: class DetectedVersion
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ResourceManagerHelper.java:78: error: cannot find symbol
+		return DetectedVersion.create().getResourceVersion(PackType.SERVER_DATA);
+		                      ^
+  symbol:   method create()
+  location: class DetectedVersion
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TickableSoundInstanceExtension.java:13: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TickableSoundInstanceExtension.java:17: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextHelper.java:29: error: cannot find symbol
+		return new OrderedText(mutableText.data.asOrderedText());
+		                                       ^
+  symbol:   method asOrderedText()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DirectionHelper.java:9: error: cannot find symbol
+	DirectionProperty FACING = new DirectionProperty(HorizontalDirectionalBlock.FACING);
+	                               ^
+  symbol:   class DirectionProperty
+  location: interface DirectionHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DirectionHelper.java:10: error: cannot find symbol
+	DirectionProperty FACING_NORMAL = new DirectionProperty(DirectionalBlock.FACING);
+	                                      ^
+  symbol:   class DirectionProperty
+  location: interface DirectionHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/WorldHelper.java:13: error: cannot find symbol
+		return serverWorld.data.getTimeOfDay();
+		                       ^
+  symbol:   method getTimeOfDay()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/WorldHelper.java:18: error: cannot find symbol
+		return clientWorld.data.getTimeOfDay();
+		                       ^
+  symbol:   method getTimeOfDay()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/WorldHelper.java:23: error: cannot find symbol
+		return world.data.getTimeOfDay();
+		                 ^
+  symbol:   method getTimeOfDay()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ClickableWidgetExtension.java:10: error: ClickableWidgetExtension is not abstract and does not override abstract method updateWidgetNarration(NarrationElementOutput) in AbstractWidget
+public class ClickableWidgetExtension extends ClickableWidgetAbstractMapping {
+       ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ClickableWidgetExtension.java:32: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ClickableWidgetExtension.java:75: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DoorBlockExtension.java:23: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DoorBlockExtension.java:29: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/DoorBlockExtension.java:31: error: incompatible types: TooltipContext cannot be converted to TooltipFlag
+		appendTooltipHelper(new ItemStack(stack), world == null ? null : new BlockView(world), tooltip, new TooltipContext(options));
+		                                                                                                                   ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockHelper.java:55: error: cannot find symbol
+		return new BlockSettings(blockSettings.data.luminance(blockState -> luminanceFunction.applyAsInt(new BlockState(blockState))));
+		                                           ^
+  symbol:   method luminance((blockStat[...]ate)))
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockHelper.java:60: error: cannot find symbol
+		final BlockBehaviour.Settings settings = BlockBehaviour.Settings.create().pistonBehavior(blockPiston ? PushReaction.BLOCK : PushReaction.NORMAL);
+		                    ^
+  symbol:   class Settings
+  location: class BlockBehaviour
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockHelper.java:60: error: cannot find symbol
+		final BlockBehaviour.Settings settings = BlockBehaviour.Settings.create().pistonBehavior(blockPiston ? PushReaction.BLOCK : PushReaction.NORMAL);
+		                                                       ^
+  symbol:   variable Settings
+  location: class BlockBehaviour
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/StairsBlockExtension.java:21: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/StairsBlockExtension.java:27: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/StairsBlockExtension.java:29: error: incompatible types: TooltipContext cannot be converted to TooltipFlag
+		appendTooltipHelper(new ItemStack(stack), world == null ? null : new BlockView(world), tooltip, new TooltipContext(options));
+		                                                                                                                   ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/StairsBlockExtension.java:43: error: cannot find symbol
+		return StairShape.convert(state.data.get(SHAPE));
+		                                    ^
+  symbol:   method get(EnumProperty<StairsShape>)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelExtension.java:28: error: constructor ModelAbstractMapping in class ModelAbstractMapping<S> cannot be applied to given types;
+		super(identifier -> layerFactory.apply(new Identifier(identifier)).data);
+		^
+  required: ModelPart,Function
+  found:    (identifie[...].data
+  reason: actual and formal argument lists differ in length
+  where S is a type-variable:
+    S extends Object declared in class ModelAbstractMapping
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelExtension.java:28: error: incompatible types: ModelPart is not a functional interface
+		super(identifier -> layerFactory.apply(new Identifier(identifier)).data);
+		      ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelExtension.java:34: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ModelExtension.java:48: error: cannot find symbol
+		final ModelPart modelPart = LayerDefinition.of(modelData, textureWidth, textureHeight).createModel();
+		                                           ^
+  symbol:   method of(MeshDefinition,int,int)
+  location: class LayerDefinition
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/InventoryHelper.java:16: error: cannot find symbol
+		return new ItemStack(ContainerHelper.splitStack(HolderBase.convertCollection(stacks), slot, amount));
+		                                    ^
+  symbol:   method splitStack(List<ItemStack>,int,int)
+  location: class ContainerHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/InventoryHelper.java:21: error: cannot find symbol
+		return new ItemStack(ContainerHelper.removeStack(HolderBase.convertCollection(stacks), slot));
+		                                    ^
+  symbol:   method removeStack(List<ItemStack>,int)
+  location: class ContainerHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/InventoryHelper.java:26: error: cannot find symbol
+		return ContainerHelper.remove(inventory.data, itemStack -> shouldRemove.test(new ItemStack(itemStack)), maxCount, dryRun);
+		                      ^
+  symbol:   method remove(Container,(itemStack[...]ack)),int,boolean)
+  location: class ContainerHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/InventoryHelper.java:31: error: cannot find symbol
+		return ContainerHelper.remove(stack.data, itemStack -> shouldRemove.test(new ItemStack(itemStack)), maxCount, dryRun);
+		                      ^
+  symbol:   method remove(ItemStack,(itemStack[...]ack)),int,boolean)
+  location: class ContainerHelper
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/AbstractSoundInstanceExtension.java:18: error: cannot find symbol
+		repeat = isRepeatable;
+		^
+  symbol:   variable repeat
+  location: class AbstractSoundInstanceExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/AbstractSoundInstanceExtension.java:28: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/AbstractSoundInstanceExtension.java:30: error: cannot find symbol
+		return super.isRepeatable();
+		            ^
+  symbol: method isRepeatable()
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/AbstractSoundInstanceExtension.java:45: error: cannot find symbol
+		Minecraft.getInstance().getSoundManager().getKeys().forEach(identifier -> consumer.accept(new Identifier(identifier)));
+		                                         ^
+  symbol:   method getKeys()
+  location: class SoundManager
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SliderWidgetExtension.java:34: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:22: error: cannot find symbol
+		super.onBreak(world.data, pos.data, state.data, player.data);
+		     ^
+  symbol: method onBreak(Level,BlockPos,BlockState,Player)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:26: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:35: error: cannot find symbol
+		return world.data instanceof LevelReader ? new ItemStack(super.getPickStack((LevelReader) world.data, pos.data, state.data)) : ItemStack.getEmptyMapped();
+		                                                              ^
+  symbol: method getPickStack(LevelReader,BlockPos,BlockState)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:40: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:46: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:52: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:54: error: incompatible types: TooltipContext cannot be converted to TooltipFlag
+		appendTooltipHelper(new ItemStack(stack), world == null ? null : new BlockView(world), tooltip, new TooltipContext(options));
+		                                                                                                                   ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:59: error: cannot find symbol
+		world.data.scheduleBlockTick(pos.data, block.data, ticks);
+		          ^
+  symbol:   method scheduleBlockTick(BlockPos,Block,int)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:64: error: cannot find symbol
+		return world.data.getBlockTickScheduler().isQueued(pos.data, block.data);
+		                 ^
+  symbol:   method getBlockTickScheduler()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:69: error: cannot find symbol
+		world.data.scheduleFluidTick(pos.data, fluid.data, ticks);
+		          ^
+  symbol:   method scheduleFluidTick(BlockPos,Fluid,int)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockExtension.java:74: error: cannot find symbol
+		return world.data.getFluidTickScheduler().isQueued(pos.data, fluid.data);
+		                 ^
+  symbol:   method getFluidTickScheduler()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:35: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:37: error: reference to render is ambiguous
+		GraphicsHolder.createInstanceSafe(context, graphicsHolder -> render(graphicsHolder, mouseX, mouseY, delta));
+		                                                             ^
+  both method render(GraphicsHolder,int,int,float) in ScreenExtension and method render(GuiGraphics,int,int,float) in ScreenExtension match
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:48: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:54: error: cannot find symbol
+		addDrawableChild(child.data);
+		^
+  symbol:   method addDrawableChild(AbstractWidget)
+  location: class ScreenExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScreenExtension.java:59: error: incompatible types: AbstractWidget cannot be converted to ClickableWidget
+		addSelectableChild(child.data);
+		                        ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityModelExtension.java:19: error: type argument T#1 is not within bounds of type-variable T#2
+public abstract class EntityModelExtension<T extends EntityAbstractMapping> extends EntityModelAbstractMapping<T> implements ModelHelper {
+                                                                                                               ^
+  where T#1,T#2 are type-variables:
+    T#1 extends EntityAbstractMapping declared in class EntityModelExtension
+    T#2 extends EntityRenderState declared in class EntityModelAbstractMapping
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityModelExtension.java:29: error: incompatible types: ModelPart is not a functional interface
+		super(identifier -> layerFactory.apply(new Identifier(identifier)).data);
+		^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityModelExtension.java:36: error: no suitable constructor found for EntityModelAbstractMapping(no arguments)
+		super();
+		^
+    constructor EntityModelAbstractMapping.EntityModelAbstractMapping(ModelPart) is not applicable
+      (actual and formal argument lists differ in length)
+    constructor EntityModelAbstractMapping.EntityModelAbstractMapping(ModelPart,Function<Identifier,RenderType>) is not applicable
+      (actual and formal argument lists differ in length)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityModelExtension.java:42: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityModelExtension.java:56: error: cannot find symbol
+		final ModelPart modelPart = LayerDefinition.of(modelData, textureWidth, textureHeight).createModel();
+		                                           ^
+  symbol:   method of(MeshDefinition,int,int)
+  location: class LayerDefinition
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextFieldWidgetExtension.java:35: error: cannot find symbol
+		super(new TextRenderer(Minecraft.getInstance().textRenderer), x, y, width, height, new Text(text.data));
+		                                              ^
+  symbol:   variable textRenderer
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextFieldWidgetExtension.java:53: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextFieldWidgetExtension.java:88: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextFieldWidgetExtension.java:94: error: cannot find symbol
+			return super.mouseClicked2(mouseX, mouseY, 0);
+			            ^
+  symbol: method mouseClicked2(double,double,int)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityHelper.java:21: error: cannot find symbol
+		return entity.data.getPitch();
+		                  ^
+  symbol:   method getPitch()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityHelper.java:26: error: cannot find symbol
+		return entity.data.getYaw();
+		                  ^
+  symbol:   method getYaw()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityHelper.java:31: error: cannot find symbol
+		entity.data.setPitch(pitch);
+		           ^
+  symbol:   method setPitch(float)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityHelper.java:36: error: cannot find symbol
+		entity.data.setYaw(yaw);
+		           ^
+  symbol:   method setYaw(float)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityHelper.java:41: error: cannot find symbol
+		serverWorld.data.spawnEntity(new ItemEntity(serverWorld.data, blockPos.getX() + 0.5, blockPos.getY() + 0.5, blockPos.getZ() + 0.5, itemStack.data));
+		                ^
+  symbol:   method spawnEntity(ItemEntity)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:11: error: cannot find symbol
+	ANNOUNCE_ADVANCEMENTS(GameRules.ANNOUNCE_ADVANCEMENTS, null),
+	                               ^
+  symbol:   variable ANNOUNCE_ADVANCEMENTS
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:14: error: cannot find symbol
+	DISABLE_ELYTRA_MOVEMENT_CHECK(GameRules.DISABLE_ELYTRA_MOVEMENT_CHECK, null),
+	                                       ^
+  symbol:   variable DISABLE_ELYTRA_MOVEMENT_CHECK
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:15: error: cannot find symbol
+	DISABLE_RAIDS(GameRules.DISABLE_RAIDS, null),
+	                       ^
+  symbol:   variable DISABLE_RAIDS
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:16: error: cannot find symbol
+	DO_DAYLIGHT_CYCLE(GameRules.DO_DAYLIGHT_CYCLE, null),
+	                           ^
+  symbol:   variable DO_DAYLIGHT_CYCLE
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:17: error: cannot find symbol
+	DO_ENTITY_DROPS(GameRules.DO_ENTITY_DROPS, null),
+	                         ^
+  symbol:   variable DO_ENTITY_DROPS
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:18: error: cannot find symbol
+	DO_FIRE_TICK(GameRules.DO_FIRE_TICK, null),
+	                      ^
+  symbol:   variable DO_FIRE_TICK
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:19: error: cannot find symbol
+	DO_IMMEDIATE_RESPAWN(GameRules.DO_IMMEDIATE_RESPAWN, null),
+	                              ^
+  symbol:   variable DO_IMMEDIATE_RESPAWN
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:20: error: cannot find symbol
+	DO_INSOMNIA(GameRules.DO_INSOMNIA, null),
+	                     ^
+  symbol:   variable DO_INSOMNIA
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:21: error: cannot find symbol
+	DO_LIMITED_CRAFTING(GameRules.DO_LIMITED_CRAFTING, null),
+	                             ^
+  symbol:   variable DO_LIMITED_CRAFTING
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:22: error: cannot find symbol
+	DO_MOB_GRIEFING(GameRules.DO_MOB_GRIEFING, null),
+	                         ^
+  symbol:   variable DO_MOB_GRIEFING
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:23: error: cannot find symbol
+	DO_MOB_LOOT(GameRules.DO_MOB_LOOT, null),
+	                     ^
+  symbol:   variable DO_MOB_LOOT
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:24: error: cannot find symbol
+	DO_MOB_SPAWNING(GameRules.DO_MOB_SPAWNING, null),
+	                         ^
+  symbol:   variable DO_MOB_SPAWNING
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:25: error: cannot find symbol
+	DO_PATROL_SPAWNING(GameRules.DO_PATROL_SPAWNING, null),
+	                            ^
+  symbol:   variable DO_PATROL_SPAWNING
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:26: error: cannot find symbol
+	DO_TILE_DROPS(GameRules.DO_TILE_DROPS, null),
+	                       ^
+  symbol:   variable DO_TILE_DROPS
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:27: error: cannot find symbol
+	DO_TRADER_SPAWNING(GameRules.DO_TRADER_SPAWNING, null),
+	                            ^
+  symbol:   variable DO_TRADER_SPAWNING
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:28: error: cannot find symbol
+	DO_VINES_SPREAD(GameRules.DO_VINES_SPREAD, null),
+	                         ^
+  symbol:   variable DO_VINES_SPREAD
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:29: error: cannot find symbol
+	DO_WARDEN_SPAWNING(GameRules.DO_WARDEN_SPAWNING, null),
+	                            ^
+  symbol:   variable DO_WARDEN_SPAWNING
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:30: error: cannot find symbol
+	DO_WEATHER_CYCLE(GameRules.DO_WEATHER_CYCLE, null),
+	                          ^
+  symbol:   variable DO_WEATHER_CYCLE
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:42: error: cannot find symbol
+	NATURAL_REGENERATION(GameRules.NATURAL_REGENERATION, null),
+	                              ^
+  symbol:   variable NATURAL_REGENERATION
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:51: error: cannot find symbol
+	COMMAND_MODIFICATION_BLOCK_LIMIT(null, GameRules.COMMAND_MODIFICATION_BLOCK_LIMIT),
+	                                                ^
+  symbol:   variable COMMAND_MODIFICATION_BLOCK_LIMIT
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:52: error: cannot find symbol
+	MAX_COMMAND_CHAIN_LENGTH(null, GameRules.MAX_COMMAND_CHAIN_LENGTH),
+	                                        ^
+  symbol:   variable MAX_COMMAND_CHAIN_LENGTH
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:53: error: cannot find symbol
+	MAX_COMMAND_FORK_COUNT(null, GameRules.MAX_COMMAND_FORK_COUNT),
+	                                      ^
+  symbol:   variable MAX_COMMAND_FORK_COUNT
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:59: error: cannot find symbol
+	SNOW_ACCUMULATION_HEIGHT(null, GameRules.SNOW_ACCUMULATION_HEIGHT),
+	                                        ^
+  symbol:   variable SNOW_ACCUMULATION_HEIGHT
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:60: error: cannot find symbol
+	SPAWN_RADIUS(null, GameRules.SPAWN_RADIUS);
+	                            ^
+  symbol:   variable SPAWN_RADIUS
+  location: class GameRules
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:27: error: cannot find symbol
+		matrix = graphicsHolder.matrixStack == null ? null : graphicsHolder.matrixStack.peek().getPositionMatrix();
+		                                                                               ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:28: error: cannot find symbol
+		vertexConsumer = graphicsHolder.vertexConsumerProvider == null ? null : graphicsHolder.vertexConsumerProvider.getBuffer(net.minecraft.client.renderer.rendertype.RenderType.getGui());
+		                                                                                                                                                                           ^
+  symbol:   method getGui()
+  location: class RenderType
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:65: error: cannot find symbol
+		matrix = graphicsHolder.matrixStack == null ? null : graphicsHolder.matrixStack.peek().getPositionMatrix();
+		                                                                               ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:66: error: cannot find symbol
+		bufferBuilder = Tessellator.getInstance().getBuffer();
+		                ^
+  symbol:   variable Tessellator
+  location: class GuiDrawing
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:67: error: cannot find symbol
+		RenderSystem.setShaderTexture(0, identifier.data);
+		            ^
+  symbol:   method setShaderTexture(int,Identifier)
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:68: error: cannot find symbol
+		RenderSystem.enableDepthTest();
+		            ^
+  symbol:   method enableDepthTest()
+  location: class RenderSystem
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:69: error: cannot find symbol
+		RenderSystem.setShader(GameRenderer::getPositionTexProgram);
+		                       ^
+  symbol:   variable GameRenderer
+  location: class GuiDrawing
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:70: error: package VertexFormat does not exist
+		bufferBuilder.begin(VertexFormat.DrawMode.QUADS, VertexFormats.POSITION_TEXTURE);
+		                                ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:70: error: cannot find symbol
+		bufferBuilder.begin(VertexFormat.DrawMode.QUADS, VertexFormats.POSITION_TEXTURE);
+		                                                 ^
+  symbol:   variable VertexFormats
+  location: class GuiDrawing
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:85: error: cannot find symbol
+		BufferRenderer.drawWithGlobalProgram(bufferBuilder.end());
+		^
+  symbol:   variable BufferRenderer
+  location: class GuiDrawing
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ButtonWidgetExtension.java:11: error: ButtonWidgetExtension is not abstract and does not override abstract method extractContents(GuiGraphicsExtractor,int,int,float) in AbstractButton
+public class ButtonWidgetExtension extends ButtonWidgetAbstractMapping {
+       ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ButtonWidgetExtension.java:36: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SoundHelper.java:11: error: cannot find symbol
+		return new SoundEvent(net.minecraft.sounds.SoundEvent.of(identifier.data));
+		                                                     ^
+  symbol:   method of(Identifier)
+  location: class SoundEvent
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TexturedButtonWidgetExtension.java:36: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TexturedButtonWidgetExtension.java:82: error: Identifier(String,String) has private access in Identifier
+		return new net.minecraft.resources.Identifier(namespace, (path.startsWith(beginning) ? path.substring(beginning.length()) : path).replace(".png", ""));
+		       ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftClientHelper.java:17: error: cannot find symbol
+		return Minecraft.getInstance().options.getViewDistance().getValue();
+		                                      ^
+  symbol:   method getViewDistance()
+  location: variable options of type Options
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftClientHelper.java:22: error: cannot find symbol
+		return Minecraft.getInstance().getResourcePackDir().toFile();
+		                              ^
+  symbol:   method getResourcePackDir()
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftClientHelper.java:27: error: cannot find symbol
+		final ClientLevel clientWorld = Minecraft.getInstance().world;
+		                                                       ^
+  symbol:   variable world
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftClientHelper.java:29: error: no suitable method found for getEntities(no arguments)
+			clientWorld.getEntities().forEach(entity -> consumer.accept(new Entity(entity)));
+			           ^
+    method Level.<T#1>getEntities(EntityTypeTest<Entity,T#1>,AABB,Predicate<? super T#1>) is not applicable
+      (cannot infer type-variable(s) T#1
+        (actual and formal argument lists differ in length))
+    method Level.<T#2>getEntities(EntityTypeTest<Entity,T#2>,AABB,Predicate<? super T#2>,List<? super T#2>) is not applicable
+      (cannot infer type-variable(s) T#2
+        (actual and formal argument lists differ in length))
+    method ClientLevel.getEntities() is not applicable
+      (getEntities() has protected access in ClientLevel)
+    method Level.<T#3>getEntities(EntityTypeTest<Entity,T#3>,AABB,Predicate<? super T#3>,List<? super T#3>,int) is not applicable
+      (cannot infer type-variable(s) T#3
+        (actual and formal argument lists differ in length))
+  where T#1,T#2,T#3 are type-variables:
+    T#1 extends Entity declared in method <T#1>getEntities(EntityTypeTest<Entity,T#1>,AABB,Predicate<? super T#1>)
+    T#2 extends Entity declared in method <T#2>getEntities(EntityTypeTest<Entity,T#2>,AABB,Predicate<? super T#2>,List<? super T#2>)
+    T#3 extends Entity declared in method <T#3>getEntities(EntityTypeTest<Entity,T#3>,AABB,Predicate<? super T#3>,List<? super T#3>,int)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftClientHelper.java:35: error: cannot find symbol
+		final ClientLevel clientWorld = Minecraft.getInstance().world;
+		                                                       ^
+  symbol:   variable world
+  location: class Minecraft
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardHelper.java:17: error: cannot find symbol
+		final net.minecraft.world.scores.Objective scoreboardObjective = scoreboard.data.getNullableObjective(name);
+		                                                                                ^
+  symbol:   method getNullableObjective(String)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardHelper.java:28: error: cannot find symbol
+		return getOrCreateScore(scoreboard, playerName, scoreboardObjective).getScore();
+		                                                                    ^
+  symbol:   method getScore()
+  location: interface ScoreAccess
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardHelper.java:33: error: cannot find symbol
+		getOrCreateScore(scoreboard, playerName, scoreboardObjective).setScore(amount);
+		                                                             ^
+  symbol:   method setScore(int)
+  location: interface ScoreAccess
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardHelper.java:38: error: cannot find symbol
+		getOrCreateScore(scoreboard, playerName, scoreboardObjective).incrementScore(amount);
+		                                                             ^
+  symbol:   method incrementScore(int)
+  location: interface ScoreAccess
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardHelper.java:42: error: cannot find symbol
+		return scoreboard.data.getOrCreateScore(ScoreHolder.fromName(playerName), scoreboardObjective.data);
+		                                                   ^
+  symbol:   method fromName(String)
+  location: interface ScoreHolder
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SlabBlockExtension.java:21: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SlabBlockExtension.java:27: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SlabBlockExtension.java:29: error: incompatible types: TooltipContext cannot be converted to TooltipFlag
+		appendTooltipHelper(new ItemStack(stack), world == null ? null : new BlockView(world), tooltip, new TooltipContext(options));
+		                                                                                                                   ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/SlabBlockExtension.java:41: error: cannot find symbol
+		return SlabType.convert(state.data.get(TYPE));
+		                                  ^
+  symbol:   method get(EnumProperty<SlabType>)
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/OptimizedRenderer.java:61: error: cannot find symbol
+			batchManager.queue(optimizedModel.uploadedParts, new VertexAttributeState(color, light, Utilities.copy(new Matrix4f(graphicsHolder.matrixStack.peek().getPositionMatrix()))));
+			                                                                                                                                              ^
+  symbol:   method peek()
+  location: variable matrixStack of type PoseStack
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/RenderLayerHelper.java:14: error: cannot find symbol
+				com.mojang.blaze3d.vertex.VertexFormat.DrawMode.TRIANGLES,
+				                                      ^
+  symbol:   variable DrawMode
+  location: class VertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/RenderLayerHelper.java:18: error: cannot find symbol
+				((net.minecraft.client.renderer.rendertype.RenderType.MultiPhase) renderLayerForPhase.data).phases
+				                                                     ^
+  symbol:   class MultiPhase
+  location: class RenderType
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/RenderLayerHelper.java:27: error: cannot find symbol
+				com.mojang.blaze3d.vertex.VertexFormat.DrawMode.QUADS,
+				                                      ^
+  symbol:   variable DrawMode
+  location: class VertexFormat
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/RenderLayerHelper.java:31: error: cannot find symbol
+				((net.minecraft.client.renderer.rendertype.RenderType.MultiPhase) renderLayerForPhase.data).phases
+				                                                     ^
+  symbol:   class MultiPhase
+  location: class RenderType
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockWithEntity.java:14: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ItemExtension.java:25: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ItemExtension.java:27: error: TooltipContext is abstract; cannot be instantiated
+		appendTooltipHelper(new ItemStack(stack), world == null ? null : new World(world), tooltip, new TooltipContext(context));
+		                                                                                            ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardCriteria.java:11: error: cannot find symbol
+	ScoreboardCriterion PLAYER_KILL_COUNT = new ScoreboardCriterion(net.minecraft.world.scores.criteria.ObjectiveCriteria.PLAYER_KILL_COUNT);
+	                                                                                                                     ^
+  symbol:   variable PLAYER_KILL_COUNT
+  location: class ObjectiveCriteria
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardCriteria.java:12: error: cannot find symbol
+	ScoreboardCriterion TOTAL_KILL_COUNT = new ScoreboardCriterion(net.minecraft.world.scores.criteria.ObjectiveCriteria.TOTAL_KILL_COUNT);
+	                                                                                                                    ^
+  symbol:   variable TOTAL_KILL_COUNT
+  location: class ObjectiveCriteria
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardCriteria.java:17: error: cannot find symbol
+	ScoreboardCriterion XP = new ScoreboardCriterion(net.minecraft.world.scores.criteria.ObjectiveCriteria.XP);
+	                                                                                                      ^
+  symbol:   variable XP
+  location: class ObjectiveCriteria
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardCriteria.java:19: error: cannot find symbol
+	ScoreboardCriterion[] TEAM_KILLS = HolderBase.convertArray(net.minecraft.world.scores.criteria.ObjectiveCriteria.TEAM_KILLS, ScoreboardCriterion[]::new, ScoreboardCriterion::new);
+	                                                                                                                ^
+  symbol:   variable TEAM_KILLS
+  location: class ObjectiveCriteria
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ScoreboardCriteria.java:20: error: cannot find symbol
+	ScoreboardCriterion[] KILLED_BY_TEAMS = HolderBase.convertArray(net.minecraft.world.scores.criteria.ObjectiveCriteria.KILLED_BY_TEAMS, ScoreboardCriterion[]::new, ScoreboardCriterion::new);
+	                                                                                                                     ^
+  symbol:   variable KILLED_BY_TEAMS
+  location: class ObjectiveCriteria
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/FenceBlockExtension.java:21: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/FenceBlockExtension.java:27: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/FenceBlockExtension.java:29: error: incompatible types: TooltipContext cannot be converted to TooltipFlag
+		appendTooltipHelper(new ItemStack(stack), world == null ? null : new BlockView(world), tooltip, new TooltipContext(options));
+		                                                                                                                   ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftServerHelper.java:14: error: cannot find symbol
+		minecraftServer.data.getWorlds().forEach(serverWorld -> consumer.accept(new ServerWorld(serverWorld)));
+		                    ^
+  symbol:   method getWorlds()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftServerHelper.java:19: error: cannot find symbol
+		minecraftServer.data.getPlayerManager().getPlayerList().forEach(serverPlayerEntity -> consumer.accept(new ServerPlayerEntity(serverPlayerEntity)));
+		                    ^
+  symbol:   method getPlayerManager()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftServerHelper.java:24: error: no suitable method found for getPlayers(no arguments)
+		serverWorld.data.getPlayers().forEach(serverPlayerEntity -> consumer.accept(new ServerPlayerEntity(serverPlayerEntity)));
+		                ^
+    method ServerLevel.getPlayers(Predicate<? super ServerPlayer>) is not applicable
+      (actual and formal argument lists differ in length)
+    method ServerLevel.getPlayers(Predicate<? super ServerPlayer>,int) is not applicable
+      (actual and formal argument lists differ in length)
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MinecraftServerHelper.java:34: error: cannot find symbol
+		return new Identifier(world.data.getRegistryKey().getValue());
+		                                ^
+  symbol:   method getRegistryKey()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MovingSoundInstanceExtension.java:18: error: cannot find symbol
+		repeat = isRepeatable;
+		^
+  symbol:   variable repeat
+  location: class MovingSoundInstanceExtension
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MovingSoundInstanceExtension.java:28: error: method does not override or implement a method from a supertype
+	@Override
+	^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MovingSoundInstanceExtension.java:30: error: cannot find symbol
+		return super.isRepeatable();
+		            ^
+  symbol: method isRepeatable()
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/MovingSoundInstanceExtension.java:50: error: cannot find symbol
+		this.repeatDelay = repeatDelay;
+		    ^
+  symbol: variable repeatDelay
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/PersistenceStateExtension.java:23: error: cannot find symbol
+		return serverWorld.data.getPersistentStateManager().getOrCreate(new Type<>(supplier, compoundTag -> {
+		                       ^
+  symbol:   method getPersistentStateManager()
+  location: variable data of type T
+  where T is a type-variable:
+    T extends Object declared in class HolderBase
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/PersistenceStateExtension.java:23: error: cannot find symbol
+		return serverWorld.data.getPersistentStateManager().getOrCreate(new Type<>(supplier, compoundTag -> {
+		                                                                    ^
+  symbol:   class Type
+  location: class PersistenceStateExtension
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
+556 errors
