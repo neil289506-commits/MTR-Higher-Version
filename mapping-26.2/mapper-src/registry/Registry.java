@@ -4,12 +4,11 @@ import com.mojang.brigadier.CommandDispatcher;
 import com.mojang.brigadier.builder.LiteralArgumentBuilder;
 import com.mojang.brigadier.tree.LiteralCommandNode;
 import net.fabricmc.fabric.api.command.v2.CommandRegistrationCallback;
-import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
+import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.creativetab.v1.FabricCreativeModeTab;
+import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.fabricmc.fabric.api.networking.v1.ServerPlayNetworking;
 import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
-import net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityTypeBuilder;
 import net.fabricmc.fabric.api.particle.v1.FabricParticleTypes;
 import net.minecraft.world.entity.EntityDimensions;
 import net.minecraft.world.entity.MobCategory;
@@ -18,6 +17,8 @@ import net.minecraft.network.FriendlyByteBuf;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.core.registries.Registries;
+import net.minecraft.network.protocol.common.custom.CustomPacketPayload;
+import io.netty.buffer.Unpooled;
 import net.minecraft.commands.Commands;
 import net.minecraft.commands.CommandSourceStack;
 import net.minecraft.network.chat.Component;
@@ -42,6 +43,11 @@ import java.util.function.Supplier;
 
 public final class Registry extends DummyClass {
 
+	/**
+	 * 26.x 的 Block／Item 建構時就需要 id，註冊期間先記下來，由各 Extension 的建構子取用
+	 */
+	public static final ThreadLocal<net.minecraft.resources.Identifier> CURRENT_ID = new ThreadLocal<>();
+
 	Identifier packetsIdentifier;
 	final Map<String, Function<PacketBufferReceiver, ? extends PacketHandler>> packets = new HashMap<>();
 	public final EventRegistry eventRegistry = new EventRegistry();
@@ -56,7 +62,7 @@ public final class Registry extends DummyClass {
 
 	@MappedMethod
 	public BlockRegistryObject registerBlock(Identifier identifier, Supplier<Block> supplier) {
-		final Block block = supplier.get();
+		final Block block = getWithId(identifier, supplier);
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.BLOCK, identifier.data, block.data));
 		return new BlockRegistryObject(block);
 	}
@@ -68,36 +74,36 @@ public final class Registry extends DummyClass {
 
 	@MappedMethod
 	public BlockRegistryObject registerBlockWithBlockItem(Identifier identifier, Supplier<Block> supplier, BiFunction<Block, ItemSettings, BlockItemExtension> function, CreativeModeTabHolder... creativeModeTabHolders) {
-		final Block block = supplier.get();
+		final Block block = getWithId(identifier, supplier);
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.BLOCK, identifier.data, block.data));
-		final BlockItemExtension blockItemExtension = function.apply(block, new ItemSettings());
+		final BlockItemExtension blockItemExtension = getWithId(identifier, () -> function.apply(block, new ItemSettings()));
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.ITEM, identifier.data, blockItemExtension));
 		for (final CreativeModeTabHolder creativeModeTabHolder : creativeModeTabHolders) {
-			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(blockItemExtension));
+			CreativeModeTabEvents.modifyOutputEvent(ResourceKey.create(Registries.CREATIVE_MODE_TAB, creativeModeTabHolder.identifier)).register(content -> content.accept(blockItemExtension));
 		}
 		return new BlockRegistryObject(block);
 	}
 
 	@MappedMethod
 	public ItemRegistryObject registerItem(Identifier identifier, Function<ItemSettings, Item> function, CreativeModeTabHolder... creativeModeTabHolders) {
-		final Item item = function.apply(new ItemSettings());
+		final Item item = getWithId(identifier, () -> function.apply(new ItemSettings()));
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.ITEM, identifier.data, item.data));
 		for (final CreativeModeTabHolder creativeModeTabHolder : creativeModeTabHolders) {
-			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(item.data));
+			CreativeModeTabEvents.modifyOutputEvent(ResourceKey.create(Registries.CREATIVE_MODE_TAB, creativeModeTabHolder.identifier)).register(content -> content.accept(item.data));
 		}
 		return new ItemRegistryObject(item);
 	}
 
 	@MappedMethod
 	public <T extends BlockEntityExtension> BlockEntityTypeRegistryObject<T> registerBlockEntityType(Identifier identifier, BiFunction<BlockPos, BlockState, T> function, Supplier<Block>... blockSuppliers) {
-		final net.minecraft.world.level.block.entity.BlockEntityType<T> blockEntityType = FabricBlockEntityTypeBuilder.create((pos, state) -> function.apply(new BlockPos(pos), new BlockState(state)), HolderBase.convertArray(blockSuppliers, net.minecraft.world.level.block.Block[]::new)).build(null);
+		final net.minecraft.world.level.block.entity.BlockEntityType<T> blockEntityType = FabricBlockEntityTypeBuilder.create((pos, state) -> function.apply(new BlockPos(pos), new BlockState(state)), HolderBase.convertArray(blockSuppliers, net.minecraft.world.level.block.Block[]::new)).build();
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.BLOCK_ENTITY_TYPE, identifier.data, blockEntityType));
 		return new BlockEntityTypeRegistryObject<>(new BlockEntityType<>(blockEntityType));
 	}
 
 	@MappedMethod
 	public <T extends EntityExtension> EntityTypeRegistryObject<T> registerEntityType(Identifier identifier, BiFunction<EntityType<?>, World, T> function, float width, float height) {
-		final net.minecraft.world.entity.EntityType<T> entityType = FabricEntityTypeBuilder.create(MobCategory.MISC, getEntityFactory(function)).dimensions(EntityDimensions.fixed(width, height)).build();
+		final net.minecraft.world.entity.EntityType<T> entityType = net.minecraft.world.entity.EntityType.Builder.of(getEntityFactory(function), MobCategory.MISC).sized(width, height).build(ResourceKey.create(Registries.ENTITY_TYPE, identifier.data));
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.ENTITY_TYPE, identifier.data, entityType));
 		return new EntityTypeRegistryObject<>(new EntityType<>(entityType));
 	}
@@ -113,21 +119,21 @@ public final class Registry extends DummyClass {
 
 	@MappedMethod
 	public ParticleTypeRegistryObject registerParticleType(Identifier identifier, boolean alwaysSpawn) {
-		final DefaultParticleType defaultParticleType = new DefaultParticleType(FabricParticleTypes.simple(alwaysSpawn));
+		final SimpleParticleType defaultParticleType = new SimpleParticleType(FabricParticleTypes.simple(alwaysSpawn));
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.PARTICLE_TYPE, identifier.data, defaultParticleType.data));
 		return new ParticleTypeRegistryObject(defaultParticleType, identifier);
 	}
 
 	@MappedMethod
 	public CreativeModeTabHolder createCreativeModeTabHolder(Identifier identifier, Supplier<ItemStack> iconSupplier) {
-		final CreativeModeTab itemGroup = FabricItemGroup.builder().icon(() -> iconSupplier.get().data).displayName(Component.translatable(String.format("itemGroup.%s.%s", identifier.data.getNamespace(), identifier.data.getPath()))).build();
-		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.ITEM_GROUP, identifier.data, itemGroup));
+		final CreativeModeTab itemGroup = FabricCreativeModeTab.builder().icon(() -> iconSupplier.get().data).title(Component.translatable(String.format("itemGroup.%s.%s", identifier.data.getNamespace(), identifier.data.getPath()))).build();
+		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.CREATIVE_MODE_TAB, identifier.data, itemGroup));
 		return new CreativeModeTabHolder(itemGroup, identifier.data);
 	}
 
 	@MappedMethod
 	public SoundEventRegistryObject registerSoundEvent(Identifier identifier) {
-		final net.minecraft.sounds.SoundEvent soundEvent = net.minecraft.sounds.SoundEvent.of(identifier.data);
+		final net.minecraft.sounds.SoundEvent soundEvent = net.minecraft.sounds.SoundEvent.createVariableRangeEvent(identifier.data);
 		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.SOUND_EVENT, identifier.data, soundEvent));
 		return new SoundEventRegistryObject(new SoundEvent(soundEvent));
 	}
@@ -147,12 +153,15 @@ public final class Registry extends DummyClass {
 	@MappedMethod
 	public void setupPackets(Identifier identifier) {
 		packetsIdentifier = identifier;
-		ServerPlayNetworking.registerGlobalReceiver(identifier.data, (server, player, handler, buf, responseSender) -> PacketBufferReceiver.receive(buf, packetBufferReceiver -> {
+		PacketPayload.type = new CustomPacketPayload.Type<>(identifier.data);
+		PayloadTypeRegistry.clientboundPlay().register(PacketPayload.type, PacketPayload.CODEC);
+		PayloadTypeRegistry.serverboundPlay().register(PacketPayload.type, PacketPayload.CODEC);
+		ServerPlayNetworking.registerGlobalReceiver(PacketPayload.type, (payload, context) -> PacketBufferReceiver.receive(Unpooled.wrappedBuffer(payload.data()), packetBufferReceiver -> {
 			final Function<PacketBufferReceiver, ? extends PacketHandler> getInstance = packets.get(packetBufferReceiver.readString());
 			if (getInstance != null) {
-				getInstance.apply(packetBufferReceiver).runServer(new MinecraftServer(server), new ServerPlayerEntity(player));
+				getInstance.apply(packetBufferReceiver).runServer(new MinecraftServer(context.server()), new ServerPlayerEntity(context.player()));
 			}
-		}, server::execute));
+		}, context.server()::execute));
 	}
 
 	@MappedMethod
@@ -163,10 +172,23 @@ public final class Registry extends DummyClass {
 	@MappedMethod
 	public <T extends PacketHandler> void sendPacketToClient(ServerPlayerEntity serverPlayerEntity, T data) {
 		if (packetsIdentifier != null) {
-			final PacketBufferSender packetBufferSender = new PacketBufferSender(PacketByteBufs::create);
+			final PacketBufferSender packetBufferSender = new PacketBufferSender(Unpooled::buffer);
 			packetBufferSender.writeString(data.getClass().getName());
 			data.write(packetBufferSender);
-			packetBufferSender.send(byteBuf -> ServerPlayNetworking.send(serverPlayerEntity.data, packetsIdentifier.data, byteBuf instanceof FriendlyByteBuf ? (FriendlyByteBuf) byteBuf : new FriendlyByteBuf(byteBuf)), serverPlayerEntity.getServerMapped()::execute);
+			packetBufferSender.send(byteBuf -> {
+				final byte[] bytes = new byte[byteBuf.readableBytes()];
+				byteBuf.readBytes(bytes);
+				ServerPlayNetworking.send(serverPlayerEntity.data, new PacketPayload(bytes));
+			}, serverPlayerEntity.getServerMapped()::execute);
+		}
+	}
+
+	private static <T> T getWithId(Identifier identifier, Supplier<T> supplier) {
+		CURRENT_ID.set(identifier.data);
+		try {
+			return supplier.get();
+		} finally {
+			CURRENT_ID.remove();
 		}
 	}
 }

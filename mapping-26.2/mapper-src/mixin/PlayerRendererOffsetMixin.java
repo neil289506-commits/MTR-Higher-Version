@@ -14,7 +14,7 @@ public abstract class PlayerRendererOffsetMixin {
 
 	@Inject(method = "getPositionOffset(Lnet/minecraft/client/network/AbstractClientPlayer;F)Lnet/minecraft/util/math/Vec3;", at = @At(value = "RETURN"), cancellable = true)
 	public void getRenderOffset(AbstractClientPlayer abstractClientPlayerEntity, float f, CallbackInfoReturnable<Vec3> callbackInfoReturnable) {
-		if (EntityHelper.HIDDEN_PLAYERS.stream().anyMatch(uuid -> uuid.equals(abstractClientPlayerEntity.getUuid()))) {
+		if (EntityHelper.HIDDEN_PLAYERS.stream().anyMatch(uuid -> uuid.equals(abstractClientPlayerEntity.getUUID()))) {
 			callbackInfoReturnable.setReturnValue(new Vec3(0, -1000, 0));
 		}
 	}

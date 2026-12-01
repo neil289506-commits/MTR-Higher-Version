@@ -1,57 +1,5 @@
-Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=37201 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
+Picked up JAVA_TOOL_OPTIONS: -Djavax.net.ssl.trustStore=/etc/ssl/certs/java/cacerts -Djavax.net.ssl.trustStoreType=JKS -Dhttps.proxyHost=127.0.0.1 -Dhttps.proxyPort=38895 -Dhttp.nonProxyHosts=localhost|127.0.0.1|::1|127.*|0.*|::|169.254.*|api.anthropic.com|api-staging.anthropic.com|api-pr-preview.anthropic.com|mcp-proxy.anthropic.com|mcp-proxy-staging.anthropic.com|registry.npmjs.org|jsr.io|npm.jsr.io|pypi.org|files.pythonhosted.org|index.crates.io|proxy.golang.org|host.docker.internal|10.*|172.16.*|172.17.*|172.18.*|172.19.*|172.20.*|172.21.*|172.22.*|172.23.*|172.24.*|172.25.*|172.26.*|172.27.*|172.28.*|172.29.*|172.30.*|172.31.*|192.168.*|100.64.0.0/10|*.svc.cluster.local|*.svc.cluster.local -Djdk.http.auth.tunneling.disabledSchemes= -Djdk.http.auth.proxying.disabledSchemes=
 Picked up _JAVA_OPTIONS: -XX:+UnlockDiagnosticVMOptions -XX:DisableIntrinsic=_base64_encodeBlock,_base64_decodeBlock
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:7: error: package org.spongepowered.asm.mixin does not exist
-import org.spongepowered.asm.mixin.Mixin;
-                                  ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:8: error: package org.spongepowered.asm.mixin.injection does not exist
-import org.spongepowered.asm.mixin.injection.At;
-                                            ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:9: error: package org.spongepowered.asm.mixin.injection does not exist
-import org.spongepowered.asm.mixin.injection.Inject;
-                                            ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:10: error: package org.spongepowered.asm.mixin.injection.callback does not exist
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-                                                     ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:12: error: cannot find symbol
-@Mixin(AvatarRenderer.class)
- ^
-  symbol: class Mixin
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:16: error: cannot find symbol
-	public void getRenderOffset(AbstractClientPlayer abstractClientPlayerEntity, float f, CallbackInfoReturnable<Vec3> callbackInfoReturnable) {
-	                                                                                      ^
-  symbol:   class CallbackInfoReturnable
-  location: class PlayerRendererOffsetMixin
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:4: error: package org.spongepowered.asm.mixin does not exist
-import org.spongepowered.asm.mixin.Mixin;
-                                  ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:5: error: package org.spongepowered.asm.mixin.gen does not exist
-import org.spongepowered.asm.mixin.gen.Accessor;
-                                      ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:7: error: cannot find symbol
-@Mixin(ServerPlayer.class)
- ^
-  symbol: class Mixin
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:9: error: package org.spongepowered.asm.mixin does not exist
-import org.spongepowered.asm.mixin.Mixin;
-                                  ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:10: error: package org.spongepowered.asm.mixin.injection does not exist
-import org.spongepowered.asm.mixin.injection.At;
-                                            ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:11: error: package org.spongepowered.asm.mixin.injection does not exist
-import org.spongepowered.asm.mixin.injection.Inject;
-                                            ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:12: error: package org.spongepowered.asm.mixin.injection.callback does not exist
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
-                                                     ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:16: error: cannot find symbol
-@Mixin(ClientLevel.class)
- ^
-  symbol: class Mixin
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:20: error: cannot find symbol
-	private void getEntities(CallbackInfoReturnable<Iterable<Entity>> callbackInfoReturnable) {
-	                         ^
-  symbol:   class CallbackInfoReturnable
-  location: class ClientWorldRenderingMixin
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/batch/MaterialProperties.java:3: error: cannot find symbol
 import com.mojang.blaze3d.platform.GlStateManager;
                                   ^
@@ -180,22 +128,6 @@ import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
                                                   ^
   symbol:   class HudRenderCallback
   location: package net.fabricmc.fabric.api.client.rendering.v1
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:7: error: package net.fabricmc.fabric.api.itemgroup.v1 does not exist
-import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
-                                           ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:8: error: package net.fabricmc.fabric.api.itemgroup.v1 does not exist
-import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
-                                           ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:9: error: cannot find symbol
-import net.fabricmc.fabric.api.networking.v1.PacketByteBufs;
-                                            ^
-  symbol:   class PacketByteBufs
-  location: package net.fabricmc.fabric.api.networking.v1
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:12: error: cannot find symbol
-import net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityTypeBuilder;
-                                                       ^
-  symbol:   class FabricEntityTypeBuilder
-  location: package net.fabricmc.fabric.api.object.builder.v1.entity
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/BlockItemExtension.java:4: error: cannot find symbol
 import net.minecraft.world.InteractionResultHolder;
                           ^
@@ -356,46 +288,6 @@ fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/TextFieldWidgetExtensio
 	                               ^
   symbol:   class GuiGraphics
   location: class TextFieldWidgetExtension
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:64: error: cannot find symbol
-	private final GameRules.Key<GameRules.BooleanRule> gameRuleBoolean;
-	                       ^
-  symbol:   class Key
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:64: error: cannot find symbol
-	private final GameRules.Key<GameRules.BooleanRule> gameRuleBoolean;
-	                                     ^
-  symbol:   class BooleanRule
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:66: error: cannot find symbol
-	private final GameRules.Key<GameRules.IntRule> gameRuleInteger;
-	                       ^
-  symbol:   class Key
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:66: error: cannot find symbol
-	private final GameRules.Key<GameRules.IntRule> gameRuleInteger;
-	                                     ^
-  symbol:   class IntRule
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
-	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
-	                            ^
-  symbol:   class Key
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
-	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
-	                                          ^
-  symbol:   class BooleanRule
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
-	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
-	                                                                                            ^
-  symbol:   class Key
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:69: error: cannot find symbol
-	GameRule(@Nullable GameRules.Key<GameRules.BooleanRule> gameRuleBoolean, @Nullable GameRules.Key<GameRules.IntRule> gameRuleInteger) {
-	                                                                                                          ^
-  symbol:   class IntRule
-  location: class GameRules
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:4: error: cannot find symbol
 import net.minecraft.client.gui.GuiGraphics;
                                ^
@@ -449,31 +341,6 @@ fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/ItemExtension.java:19: 
 	             ^
   symbol:   class InteractionResultHolder
   location: class ItemExtension
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:15: error: cannot find symbol
-	@Inject(method = "getPositionOffset(Lnet/minecraft/client/network/AbstractClientPlayer;F)Lnet/minecraft/util/math/Vec3;", at = @At(value = "RETURN"), cancellable = true)
-	 ^
-  symbol:   class Inject
-  location: class PlayerRendererOffsetMixin
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:15: error: cannot find symbol
-	@Inject(method = "getPositionOffset(Lnet/minecraft/client/network/AbstractClientPlayer;F)Lnet/minecraft/util/math/Vec3;", at = @At(value = "RETURN"), cancellable = true)
-	                                                                                                                                ^
-  symbol:   class At
-  location: class PlayerRendererOffsetMixin
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerTeleportationStateAccessor.java:10: error: cannot find symbol
-	@Accessor("inTeleportationState")
-	 ^
-  symbol:   class Accessor
-  location: interface PlayerTeleportationStateAccessor
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:19: error: cannot find symbol
-	@Inject(method = "getEntities", at = @At(value = "RETURN"), cancellable = true)
-	 ^
-  symbol:   class Inject
-  location: class ClientWorldRenderingMixin
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/ClientWorldRenderingMixin.java:19: error: cannot find symbol
-	@Inject(method = "getEntities", at = @At(value = "RETURN"), cancellable = true)
-	                                      ^
-  symbol:   class At
-  location: class ClientWorldRenderingMixin
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
 @ParametersAreNonnullByDefault
 ^
@@ -504,11 +371,6 @@ fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/package-info.java:2: 
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/package-info.java:2: error: ParametersAreNonnullByDefault is not a repeatable annotation interface
 @ParametersAreNonnullByDefault
 ^
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mixin/PlayerRendererOffsetMixin.java:17: error: cannot find symbol
-		if (EntityHelper.HIDDEN_PLAYERS.stream().anyMatch(uuid -> uuid.equals(abstractClientPlayerEntity.getUuid()))) {
-		                                                                                                ^
-  symbol:   method getUuid()
-  location: variable abstractClientPlayerEntity of type AbstractClientPlayer
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/render/model/RawMesh.java:134: error: cannot find symbol
 				final double ax = vertices.get(i1).position.getX() - vertices.get(i0).position.getX();
 				                                           ^
@@ -1626,71 +1488,21 @@ fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/CommandBuilder.java:1
 			                                    ^
   symbol:   method getWorld()
   location: class CommandSourceStack
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:76: error: cannot find symbol
-			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(blockItemExtension));
-			^
-  symbol:   variable ItemGroupEvents
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:122: error: cannot find symbol
+		final SimpleParticleType defaultParticleType = new SimpleParticleType(FabricParticleTypes.simple(alwaysSpawn));
+		      ^
+  symbol:   class SimpleParticleType
   location: class Registry
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:76: error: cannot find symbol
-			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(blockItemExtension));
-			                                                            ^
-  symbol:   variable ITEM_GROUP
-  location: class Registries
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:86: error: cannot find symbol
-			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(item.data));
-			^
-  symbol:   variable ItemGroupEvents
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:122: error: cannot find symbol
+		final SimpleParticleType defaultParticleType = new SimpleParticleType(FabricParticleTypes.simple(alwaysSpawn));
+		                                                   ^
+  symbol:   class SimpleParticleType
   location: class Registry
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:86: error: cannot find symbol
-			ItemGroupEvents.modifyEntriesEvent(ResourceKey.of(Registries.ITEM_GROUP, creativeModeTabHolder.identifier)).register(content -> content.add(item.data));
-			                                                            ^
-  symbol:   variable ITEM_GROUP
-  location: class Registries
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:100: error: cannot find symbol
-		final net.minecraft.world.entity.EntityType<T> entityType = FabricEntityTypeBuilder.create(MobCategory.MISC, getEntityFactory(function)).dimensions(EntityDimensions.fixed(width, height)).build();
-		                                                            ^
-  symbol:   variable FabricEntityTypeBuilder
-  location: class Registry
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:123: error: cannot find symbol
-		final CreativeModeTab itemGroup = FabricItemGroup.builder().icon(() -> iconSupplier.get().data).displayName(Component.translatable(String.format("itemGroup.%s.%s", identifier.data.getNamespace(), identifier.data.getPath()))).build();
-		                                  ^
-  symbol:   variable FabricItemGroup
-  location: class Registry
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:124: error: cannot find symbol
-		objectsToRegister.add(() -> net.minecraft.core.Registry.register(BuiltInRegistries.ITEM_GROUP, identifier.data, itemGroup));
-		                                                                                  ^
-  symbol:   variable ITEM_GROUP
-  location: class BuiltInRegistries
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:130: error: cannot find symbol
-		final net.minecraft.sounds.SoundEvent soundEvent = net.minecraft.sounds.SoundEvent.of(identifier.data);
-		                                                                                  ^
-  symbol:   method of(Identifier)
-  location: class SoundEvent
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:150: error: method registerGlobalReceiver in class ServerPlayNetworking cannot be applied to given types;
-		ServerPlayNetworking.registerGlobalReceiver(identifier.data, (server, player, handler, buf, responseSender) -> PacketBufferReceiver.receive(buf, packetBufferReceiver -> {
-		                    ^
-  required: Type<T>,PlayPayloadHandler<T>
-  found:    Identifier,(server,pl[...]cute)
-  reason: cannot infer type-variable(s) T
-    (argument mismatch; Identifier cannot be converted to Type<T>)
-  where T is a type-variable:
-    T extends CustomPacketPayload declared in method <T>registerGlobalReceiver(Type<T>,PlayPayloadHandler<T>)
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:166: error: cannot find symbol
-			final PacketBufferSender packetBufferSender = new PacketBufferSender(PacketByteBufs::create);
-			                                                                     ^
-  symbol:   variable PacketByteBufs
-  location: class Registry
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:169: error: cannot find symbol
-			packetBufferSender.send(byteBuf -> ServerPlayNetworking.send(serverPlayerEntity.data, packetsIdentifier.data, byteBuf instanceof FriendlyByteBuf ? (FriendlyByteBuf) byteBuf : new FriendlyByteBuf(byteBuf)), serverPlayerEntity.getServerMapped()::execute);
-			                                                                                                                                                                                                                                ^
+fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:182: error: cannot find symbol
+			}, serverPlayerEntity.getServerMapped()::execute);
+			                     ^
   symbol:   method getServerMapped()
   location: variable serverPlayerEntity of type ServerPlayerEntity
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/Registry.java:169: error: method send in class ServerPlayNetworking cannot be applied to given types;
-			packetBufferSender.send(byteBuf -> ServerPlayNetworking.send(serverPlayerEntity.data, packetsIdentifier.data, byteBuf instanceof FriendlyByteBuf ? (FriendlyByteBuf) byteBuf : new FriendlyByteBuf(byteBuf)), serverPlayerEntity.getServerMapped()::execute);
-			                                                       ^
-  required: ServerPlayer,CustomPacketPayload
-  found:    ServerPlayer,Identifier,byteBuf in[...]eBuf)
-  reason: actual and formal argument lists differ in length
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/registry/RegistryClient.java:45: error: <T,S>register(BlockEntityType<? extends T>,BlockEntityRendererProvider<T,S>) has private access in BlockEntityRenderers
 		objectsToRegister.add(() -> BlockEntityRenderers.register(blockEntityType.get().data, context -> rendererInstance.apply(new BlockEntityRenderer.Argument(context))));
 		                                                ^
@@ -2214,126 +2026,6 @@ fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/EntityHelper.java:41: e
   location: variable data of type T
   where T is a type-variable:
     T extends Object declared in class HolderBase
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:11: error: cannot find symbol
-	ANNOUNCE_ADVANCEMENTS(GameRules.ANNOUNCE_ADVANCEMENTS, null),
-	                               ^
-  symbol:   variable ANNOUNCE_ADVANCEMENTS
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:14: error: cannot find symbol
-	DISABLE_ELYTRA_MOVEMENT_CHECK(GameRules.DISABLE_ELYTRA_MOVEMENT_CHECK, null),
-	                                       ^
-  symbol:   variable DISABLE_ELYTRA_MOVEMENT_CHECK
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:15: error: cannot find symbol
-	DISABLE_RAIDS(GameRules.DISABLE_RAIDS, null),
-	                       ^
-  symbol:   variable DISABLE_RAIDS
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:16: error: cannot find symbol
-	DO_DAYLIGHT_CYCLE(GameRules.DO_DAYLIGHT_CYCLE, null),
-	                           ^
-  symbol:   variable DO_DAYLIGHT_CYCLE
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:17: error: cannot find symbol
-	DO_ENTITY_DROPS(GameRules.DO_ENTITY_DROPS, null),
-	                         ^
-  symbol:   variable DO_ENTITY_DROPS
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:18: error: cannot find symbol
-	DO_FIRE_TICK(GameRules.DO_FIRE_TICK, null),
-	                      ^
-  symbol:   variable DO_FIRE_TICK
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:19: error: cannot find symbol
-	DO_IMMEDIATE_RESPAWN(GameRules.DO_IMMEDIATE_RESPAWN, null),
-	                              ^
-  symbol:   variable DO_IMMEDIATE_RESPAWN
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:20: error: cannot find symbol
-	DO_INSOMNIA(GameRules.DO_INSOMNIA, null),
-	                     ^
-  symbol:   variable DO_INSOMNIA
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:21: error: cannot find symbol
-	DO_LIMITED_CRAFTING(GameRules.DO_LIMITED_CRAFTING, null),
-	                             ^
-  symbol:   variable DO_LIMITED_CRAFTING
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:22: error: cannot find symbol
-	DO_MOB_GRIEFING(GameRules.DO_MOB_GRIEFING, null),
-	                         ^
-  symbol:   variable DO_MOB_GRIEFING
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:23: error: cannot find symbol
-	DO_MOB_LOOT(GameRules.DO_MOB_LOOT, null),
-	                     ^
-  symbol:   variable DO_MOB_LOOT
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:24: error: cannot find symbol
-	DO_MOB_SPAWNING(GameRules.DO_MOB_SPAWNING, null),
-	                         ^
-  symbol:   variable DO_MOB_SPAWNING
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:25: error: cannot find symbol
-	DO_PATROL_SPAWNING(GameRules.DO_PATROL_SPAWNING, null),
-	                            ^
-  symbol:   variable DO_PATROL_SPAWNING
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:26: error: cannot find symbol
-	DO_TILE_DROPS(GameRules.DO_TILE_DROPS, null),
-	                       ^
-  symbol:   variable DO_TILE_DROPS
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:27: error: cannot find symbol
-	DO_TRADER_SPAWNING(GameRules.DO_TRADER_SPAWNING, null),
-	                            ^
-  symbol:   variable DO_TRADER_SPAWNING
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:28: error: cannot find symbol
-	DO_VINES_SPREAD(GameRules.DO_VINES_SPREAD, null),
-	                         ^
-  symbol:   variable DO_VINES_SPREAD
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:29: error: cannot find symbol
-	DO_WARDEN_SPAWNING(GameRules.DO_WARDEN_SPAWNING, null),
-	                            ^
-  symbol:   variable DO_WARDEN_SPAWNING
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:30: error: cannot find symbol
-	DO_WEATHER_CYCLE(GameRules.DO_WEATHER_CYCLE, null),
-	                          ^
-  symbol:   variable DO_WEATHER_CYCLE
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:42: error: cannot find symbol
-	NATURAL_REGENERATION(GameRules.NATURAL_REGENERATION, null),
-	                              ^
-  symbol:   variable NATURAL_REGENERATION
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:51: error: cannot find symbol
-	COMMAND_MODIFICATION_BLOCK_LIMIT(null, GameRules.COMMAND_MODIFICATION_BLOCK_LIMIT),
-	                                                ^
-  symbol:   variable COMMAND_MODIFICATION_BLOCK_LIMIT
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:52: error: cannot find symbol
-	MAX_COMMAND_CHAIN_LENGTH(null, GameRules.MAX_COMMAND_CHAIN_LENGTH),
-	                                        ^
-  symbol:   variable MAX_COMMAND_CHAIN_LENGTH
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:53: error: cannot find symbol
-	MAX_COMMAND_FORK_COUNT(null, GameRules.MAX_COMMAND_FORK_COUNT),
-	                                      ^
-  symbol:   variable MAX_COMMAND_FORK_COUNT
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:59: error: cannot find symbol
-	SNOW_ACCUMULATION_HEIGHT(null, GameRules.SNOW_ACCUMULATION_HEIGHT),
-	                                        ^
-  symbol:   variable SNOW_ACCUMULATION_HEIGHT
-  location: class GameRules
-fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GameRule.java:60: error: cannot find symbol
-	SPAWN_RADIUS(null, GameRules.SPAWN_RADIUS);
-	                            ^
-  symbol:   variable SPAWN_RADIUS
-  location: class GameRules
 fabric/26.2-mapping/src/main/java/org/mtr/mapping/mapper/GuiDrawing.java:27: error: cannot find symbol
 		matrix = graphicsHolder.matrixStack == null ? null : graphicsHolder.matrixStack.peek().getPositionMatrix();
 		                                                                               ^
@@ -2609,4 +2301,4 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-556 errors
+490 errors
