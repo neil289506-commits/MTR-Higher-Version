@@ -1,7 +1,7 @@
 package org.mtr.mapping.mapper;
 
 import com.mojang.blaze3d.vertex.PoseStack;
-import com.mojang.math.Axis;
+
 import org.mtr.mapping.annotation.MappedMethod;
 import org.mtr.mapping.holder.Identifier;
 import org.mtr.mapping.holder.OverlayTexture;
@@ -99,7 +99,7 @@ public final class OptimizedModel extends DummyClass {
 					final PoseStack matrixStack = new PoseStack();
 					matrixStack.translate(x, y, z);
 					if (flipped) {
-						matrixStack.multiply(Axis.POSITIVE_Y.rotationDegrees(180));
+						matrixStack.multiply(com.mojang.math.Axis.POSITIVE_Y.rotationDegrees(180));
 					}
 					modelPart.modelPart.render(matrixStack, capturingVertexConsumer, light, OverlayTexture.getDefaultUvMapped());
 				});

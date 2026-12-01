@@ -1,6 +1,6 @@
 package org.mtr.mapping.mapper;
 
-import net.minecraft.nbt.CompoundTag;
+
 import net.minecraft.network.protocol.game.ClientGamePacketListener;
 import net.minecraft.network.protocol.Packet;
 import net.minecraft.network.protocol.game.ClientboundBlockEntityDataPacket;
@@ -16,14 +16,14 @@ public abstract class BlockEntityExtension extends BlockEntityAbstractMapping {
 
 	@Deprecated
 	@Override
-	protected final void writeNbt(CompoundTag nbt) {
+	protected final void writeNbt(net.minecraft.nbt.CompoundTag nbt) {
 		super.writeNbt(nbt);
 		writeCompoundTag(new CompoundTag(nbt));
 	}
 
 	@Deprecated
 	@Override
-	public final void readNbt(CompoundTag nbt) {
+	public final void readNbt(net.minecraft.nbt.CompoundTag nbt) {
 		super.readNbt(nbt);
 		readCompoundTag(new CompoundTag(nbt));
 	}
@@ -44,7 +44,7 @@ public abstract class BlockEntityExtension extends BlockEntityAbstractMapping {
 
 	@Deprecated
 	@Override
-	public final CompoundTag toInitialChunkDataNbt() {
+	public final net.minecraft.nbt.CompoundTag toInitialChunkDataNbt() {
 		return createNbt();
 	}
 

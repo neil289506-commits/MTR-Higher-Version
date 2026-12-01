@@ -8,7 +8,7 @@ import com.mojang.blaze3d.vertex.Tesselator;
 import com.mojang.blaze3d.vertex.VertexConsumer;
 import net.minecraft.client.renderer.MultiBufferSource;
 import com.mojang.blaze3d.vertex.PoseStack;
-import com.mojang.math.Axis;
+
 import org.joml.Matrix3f;
 import org.joml.Matrix4f;
 import org.mtr.mapping.annotation.MappedMethod;
@@ -104,42 +104,42 @@ public final class GraphicsHolder extends DummyClass {
 	@MappedMethod
 	public void rotateXRadians(float angle) {
 		if (matrixStack != null) {
-			matrixStack.multiply(Axis.POSITIVE_X.rotation(angle));
+			matrixStack.multiply(com.mojang.math.Axis.POSITIVE_X.rotation(angle));
 		}
 	}
 
 	@MappedMethod
 	public void rotateYRadians(float angle) {
 		if (matrixStack != null) {
-			matrixStack.multiply(Axis.POSITIVE_Y.rotation(angle));
+			matrixStack.multiply(com.mojang.math.Axis.POSITIVE_Y.rotation(angle));
 		}
 	}
 
 	@MappedMethod
 	public void rotateZRadians(float angle) {
 		if (matrixStack != null) {
-			matrixStack.multiply(Axis.POSITIVE_Z.rotation(angle));
+			matrixStack.multiply(com.mojang.math.Axis.POSITIVE_Z.rotation(angle));
 		}
 	}
 
 	@MappedMethod
 	public void rotateXDegrees(float angle) {
 		if (matrixStack != null) {
-			matrixStack.multiply(Axis.POSITIVE_X.rotationDegrees(angle));
+			matrixStack.multiply(com.mojang.math.Axis.POSITIVE_X.rotationDegrees(angle));
 		}
 	}
 
 	@MappedMethod
 	public void rotateYDegrees(float angle) {
 		if (matrixStack != null) {
-			matrixStack.multiply(Axis.POSITIVE_Y.rotationDegrees(angle));
+			matrixStack.multiply(com.mojang.math.Axis.POSITIVE_Y.rotationDegrees(angle));
 		}
 	}
 
 	@MappedMethod
 	public void rotateZDegrees(float angle) {
 		if (matrixStack != null) {
-			matrixStack.multiply(Axis.POSITIVE_Z.rotationDegrees(angle));
+			matrixStack.multiply(com.mojang.math.Axis.POSITIVE_Z.rotationDegrees(angle));
 		}
 	}
 
